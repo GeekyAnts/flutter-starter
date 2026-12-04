@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/utils/common.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/utils/common.dart';
 
 class CustomTextLabel extends StatelessWidget {
   final dynamic title;
@@ -14,17 +14,19 @@ class CustomTextLabel extends StatelessWidget {
   final String? fontFamily;
   final bool isRequired;
 
-  const CustomTextLabel(this.title,
-      {super.key,
-      this.fontSize,
-      this.fontWeight = FontWeight.normal,
-      this.color = Colors.black,
-      this.textAlign = TextAlign.start,
-      this.maxLines = 50,
-      this.fontHeight,
-      this.fontFamily,
-      this.formatCurrency = false,
-      this.isRequired = false});
+  const CustomTextLabel(
+    this.title, {
+    super.key,
+    this.fontSize,
+    this.fontWeight = FontWeight.normal,
+    this.color = Colors.black,
+    this.textAlign = TextAlign.start,
+    this.maxLines = 50,
+    this.fontHeight,
+    this.fontFamily,
+    this.formatCurrency = false,
+    this.isRequired = false,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -45,7 +47,7 @@ class CustomTextLabel extends StatelessWidget {
               fontWeight: fontWeight,
               color: AppColors.colorError,
             ),
-          )
+          ),
         ],
       );
     }
@@ -55,20 +57,29 @@ class CustomTextLabel extends StatelessWidget {
 
   renderContent() {
     return Text(
-      (formatCurrency ? Common.formatPrice(title ?? "") : title?.toString() ?? "").trim(),
+      (formatCurrency
+              ? Common.formatPrice(title ?? "")
+              : title?.toString() ?? "")
+          .trim(),
       textAlign: textAlign,
       overflow: TextOverflow.ellipsis,
       maxLines: maxLines,
       style: TextStyle(
-          fontFamily: fontFamily ?? 'Inter',
-          height: fontHeight ?? 22.27 / 19,
-          fontSize: fontSize ?? 14,
-          fontWeight: fontWeight,
-          color: color),
+        fontFamily: fontFamily ?? 'Inter',
+        height: fontHeight ?? 22.27 / 19,
+        fontSize: fontSize ?? 14,
+        fontWeight: fontWeight,
+        color: color,
+      ),
     );
   }
 
-  static renderBaseTitle({String? title, FontWeight? fontWeight, bool isRequired = false, Color? titleColor}) {
+  static renderBaseTitle({
+    String? title,
+    FontWeight? fontWeight,
+    bool isRequired = false,
+    Color? titleColor,
+  }) {
     return Container(
       padding: EdgeInsets.only(bottom: 5),
       child: CustomTextLabel(
@@ -87,7 +98,12 @@ class ErrorTextWidget extends StatelessWidget {
   final Color? errorTextColor;
   final EdgeInsets? margin;
 
-  const ErrorTextWidget({super.key, this.errorText, this.errorTextColor, this.margin});
+  const ErrorTextWidget({
+    super.key,
+    this.errorText,
+    this.errorTextColor,
+    this.margin,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -103,7 +119,11 @@ class ErrorTextWidget extends StatelessWidget {
           ),
           SizedBox(width: 2),
           Expanded(
-            child: CustomTextLabel(errorText, color: errorTextColor ?? Colors.red, fontSize: 14),
+            child: CustomTextLabel(
+              errorText,
+              color: errorTextColor ?? Colors.red,
+              fontSize: 14,
+            ),
           ),
         ],
       ),

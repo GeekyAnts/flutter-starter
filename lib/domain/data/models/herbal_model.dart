@@ -1,5 +1,5 @@
-import 'package:sotaynamduoc/domain/data/entities/herbal_entity.dart';
-import 'package:sotaynamduoc/domain/data/entities/herbal_image_entity.dart';
+import 'package:codebase_app/domain/data/entities/herbal_entity.dart';
+import 'package:codebase_app/domain/data/entities/herbal_image_entity.dart';
 
 class HerbalModel {
   String? id;
@@ -73,7 +73,7 @@ class HerbalModel {
     contraindications = json['contraindications']?.toString();
     sideEffects = json['sideEffects']?.toString();
     thumbnail = json['thumbnail']?.toString();
-    
+
     if (json['images'] != null) {
       final v = json['images'];
       final arr0 = <HerbalImageEntity>[];
@@ -82,7 +82,7 @@ class HerbalModel {
       });
       images = arr0;
     }
-    
+
     viewCount = json['viewCount']?.toInt();
     likeCount = json['likeCount']?.toInt();
     authorId = json['authorId']?.toString();
@@ -111,7 +111,7 @@ class HerbalModel {
     data['contraindications'] = contraindications;
     data['sideEffects'] = sideEffects;
     data['thumbnail'] = thumbnail;
-    
+
     if (images != null) {
       final v = images!;
       final arr0 = [];
@@ -120,7 +120,7 @@ class HerbalModel {
       }
       data['images'] = arr0;
     }
-    
+
     data['viewCount'] = viewCount;
     data['likeCount'] = likeCount;
     data['authorId'] = authorId;
@@ -216,4 +216,4 @@ class HerbalModel {
       updatedAt: updatedAt ?? this.updatedAt,
     );
   }
-} 
+}

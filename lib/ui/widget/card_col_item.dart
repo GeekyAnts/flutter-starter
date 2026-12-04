@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:scale_size/scale_size.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/domain/network/api_constant.dart';
-import 'package:sotaynamduoc/ui/widget/base_network_image.dart';
-import 'package:sotaynamduoc/ui/widget/custom_text_label.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/domain/network/api_constant.dart';
+import 'package:codebase_app/ui/widget/base_network_image.dart';
+import 'package:codebase_app/ui/widget/custom_text_label.dart';
 
 class CardColItemWidget extends StatefulWidget {
   final VoidCallback onTap;

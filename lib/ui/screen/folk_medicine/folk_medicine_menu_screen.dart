@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base.dart';
-import 'package:sotaynamduoc/blocs/cubit.dart';
-import 'package:sotaynamduoc/domain/data/enums/enums.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/ui/screen/folk_medicine/folk_medicine_menu_body_screen.dart';
-import 'package:sotaynamduoc/ui/widget/base_appbar.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
+import 'package:codebase_app/blocs/base_bloc/base.dart';
+import 'package:codebase_app/blocs/cubit.dart';
+import 'package:codebase_app/domain/data/enums/enums.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/ui/screen/folk_medicine/folk_medicine_menu_body_screen.dart';
+import 'package:codebase_app/ui/widget/base_appbar.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
 
 class FolkMedicineMenuScreen extends StatelessWidget {
   const FolkMedicineMenuScreen({super.key});

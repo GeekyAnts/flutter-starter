@@ -1,7 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/domain/repositories/tip_repository.dart';
-import 'package:sotaynamduoc/blocs/tip/tip_event.dart';
-import 'package:sotaynamduoc/blocs/tip/tip_state.dart';
+import 'package:codebase_app/domain/repositories/tip_repository.dart';
+import 'package:codebase_app/blocs/tip/tip_event.dart';
+import 'package:codebase_app/blocs/tip/tip_state.dart';
 
 class TipBloc extends Bloc<TipEvent, TipState> {
   final TipRepository tipRepository;

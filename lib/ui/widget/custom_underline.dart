@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/res/resources.dart';
+import 'package:codebase_app/res/resources.dart';
 
 class CustomUnderLine extends StatelessWidget {
   final Color color;
@@ -8,9 +8,6 @@ class CustomUnderLine extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Container(
-      height: 1,
-      color: color,
-    );
+    return Container(height: 1, color: color);
   }
 }

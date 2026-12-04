@@ -1,12 +1,10 @@
-import 'package:sotaynamduoc/domain/data/datasources/datasource.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/datasources/datasource.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
 
 class HerbalRepository {
   final HerbalRemoteDataSource remoteDataSource;
 
-  HerbalRepository({
-    required this.remoteDataSource,
-  });
+  HerbalRepository({required this.remoteDataSource});
 
   Future<List<HerbalModel>> getHerbals({
     int? page,
@@ -27,7 +25,7 @@ class HerbalRepository {
         family: family,
         isActive: isActive,
       );
-      
+
       return herbals;
     } catch (e) {
       return Future.error(e);
@@ -50,7 +48,9 @@ class HerbalRepository {
     }
   }
 
-  Future<List<HerbalModel>> getHerbalsByScientificName(String scientificName) async {
+  Future<List<HerbalModel>> getHerbalsByScientificName(
+    String scientificName,
+  ) async {
     try {
       return await remoteDataSource.getHerbalsByScientificName(scientificName);
     } catch (e) {
@@ -81,4 +81,4 @@ class HerbalRepository {
       return Future.error(e);
     }
   }
-} 
+}

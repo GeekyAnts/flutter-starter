@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/domain/data/models/news_model.dart';
-import 'package:sotaynamduoc/ui/screen/screen.dart';
-import 'package:sotaynamduoc/ui/screen/news/news_detail_screen.dart';
-import 'package:sotaynamduoc/ui/screen/news/news_list_screen.dart';
+import 'package:codebase_app/domain/data/models/news_model.dart';
+import 'package:codebase_app/ui/screen/screen.dart';
+import 'package:codebase_app/ui/screen/news/news_detail_screen.dart';
+import 'package:codebase_app/ui/screen/news/news_list_screen.dart';
 import 'package:page_transition/page_transition.dart';
-import 'package:sotaynamduoc/ui/screen/shortcut_page/discovery/discovery_screen.dart';
-import 'package:sotaynamduoc/ui/screen/shortcut_page/knowledge/knowledge_screen.dart';
-import 'package:sotaynamduoc/ui/screen/shortcut_page/discovery/quick_action_screen.dart';
-import 'package:sotaynamduoc/ui/screen/test/fcm_test_screen.dart';
+import 'package:codebase_app/ui/screen/shortcut_page/discovery/discovery_screen.dart';
+import 'package:codebase_app/ui/screen/shortcut_page/knowledge/knowledge_screen.dart';
+import 'package:codebase_app/ui/screen/shortcut_page/discovery/quick_action_screen.dart';
+import 'package:codebase_app/ui/screen/test/fcm_test_screen.dart';
 
 import 'domain/data/models/models.dart';
 

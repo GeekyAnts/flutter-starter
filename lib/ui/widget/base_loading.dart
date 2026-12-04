@@ -2,13 +2,13 @@ import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:scale_size/scale_size.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base_state.dart';
-import 'package:sotaynamduoc/gen/assets.gen.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/ui/widget/custom_text_label.dart';
-import 'package:sotaynamduoc/ui/widget/loading_template.dart';
+import 'package:codebase_app/blocs/base_bloc/base.dart';
+import 'package:codebase_app/blocs/base_bloc/base_state.dart';
+import 'package:codebase_app/gen/assets.gen.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/ui/widget/custom_text_label.dart';
+import 'package:codebase_app/ui/widget/loading_template.dart';
 
 class CustomLoading<T extends Cubit<BaseState>> extends StatelessWidget {
   final String? message;

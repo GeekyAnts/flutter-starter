@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_html/flutter_html.dart';
-import 'package:sotaynamduoc/res/resources.dart';
+import 'package:codebase_app/res/resources.dart';
 
 class HtmlStyleHelper {
   static Map<String, Style> getNewsContentStyle() {

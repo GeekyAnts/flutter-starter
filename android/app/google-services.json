@@ -1,15 +1,15 @@
 {
   "project_info": {
     "project_number": "228679159711",
-    "project_id": "sotaynamduoc",
-    "storage_bucket": "sotaynamduoc.firebasestorage.app"
+    "project_id": "codebase_app",
+    "storage_bucket": "codebase_app.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
         "mobilesdk_app_id": "1:228679159711:android:d797ff2dc034680c26b7aa",
         "android_client_info": {
-          "package_name": "com.example.sotaynamduoc"
+          "package_name": "com.example.codebase_app"
         }
       },
       "oauth_client": [
@@ -17,7 +17,7 @@
           "client_id": "228679159711-k41tgofkrglamkn6khb79ttp772ej4ir.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
-            "package_name": "com.example.sotaynamduoc",
+            "package_name": "com.example.codebase_app",
             "certificate_hash": "da86a90be758b3dceb87f3cd3e210a9dc4d6e502"
           }
         },

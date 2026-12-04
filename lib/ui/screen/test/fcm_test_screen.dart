@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/services/fcm_service.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/ui/widget/base_appbar.dart';
-import 'package:sotaynamduoc/ui/widget/base_screen.dart';
-import 'package:sotaynamduoc/injection_container.dart' as getIt;
-import 'package:sotaynamduoc/domain/repositories/fcm_repository.dart';
-import 'package:sotaynamduoc/blocs/fcm_cubit.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base.dart';
+import 'package:codebase_app/services/fcm_service.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/ui/widget/base_appbar.dart';
+import 'package:codebase_app/ui/widget/base_screen.dart';
+import 'package:codebase_app/injection_container.dart' as getIt;
+import 'package:codebase_app/domain/repositories/fcm_repository.dart';
+import 'package:codebase_app/blocs/fcm_cubit.dart';
+import 'package:codebase_app/blocs/base_bloc/base.dart';
 
 class FCMTestScreen extends StatelessWidget {
   const FCMTestScreen({super.key});
@@ -118,7 +118,9 @@ class _FCMTestScreenState extends State<_FCMTestScreenContent> {
                                 icon: const Icon(Icons.copy, size: 20),
                                 onPressed: () {
                                   // Copy to clipboard would need clipboard package
-                                  _showSnackBar('Token: ${_fcmService.fcmToken}');
+                                  _showSnackBar(
+                                    'Token: ${_fcmService.fcmToken}',
+                                  );
                                 },
                                 tooltip: 'Show full token',
                               ),
@@ -161,10 +163,11 @@ class _FCMTestScreenState extends State<_FCMTestScreenContent> {
                         FutureBuilder<bool>(
                           future: _fcmService.isPermissionGranted(),
                           builder: (context, snapshot) {
-                            if (snapshot.connectionState == ConnectionState.waiting) {
+                            if (snapshot.connectionState ==
+                                ConnectionState.waiting) {
                               return const Text('Checking permission...');
                             }
-                            
+
                             final isGranted = snapshot.data ?? false;
                             return Column(
                               crossAxisAlignment: CrossAxisAlignment.start,
@@ -172,15 +175,23 @@ class _FCMTestScreenState extends State<_FCMTestScreenContent> {
                                 Row(
                                   children: [
                                     Icon(
-                                      isGranted ? Icons.check_circle : Icons.cancel,
-                                      color: isGranted ? Colors.green : Colors.red,
+                                      isGranted
+                                          ? Icons.check_circle
+                                          : Icons.cancel,
+                                      color: isGranted
+                                          ? Colors.green
+                                          : Colors.red,
                                     ),
                                     const SizedBox(width: 8),
                                     Text(
-                                      isGranted ? 'Permission Granted ✅' : 'Permission Denied ❌',
+                                      isGranted
+                                          ? 'Permission Granted ✅'
+                                          : 'Permission Denied ❌',
                                       style: TextStyle(
                                         fontWeight: FontWeight.bold,
-                                        color: isGranted ? Colors.green : Colors.red,
+                                        color: isGranted
+                                            ? Colors.green
+                                            : Colors.red,
                                       ),
                                     ),
                                   ],
@@ -196,12 +207,13 @@ class _FCMTestScreenState extends State<_FCMTestScreenContent> {
                                     icon: const Icon(Icons.settings),
                                     label: const Text('Request Permission'),
                                     onPressed: () async {
-                                      final granted = await _fcmService.requestPermissionAgain();
+                                      final granted = await _fcmService
+                                          .requestPermissionAgain();
                                       setState(() {});
                                       _showSnackBar(
-                                        granted 
-                                          ? 'Permission granted!' 
-                                          : 'Permission denied. Please enable in Settings.',
+                                        granted
+                                            ? 'Permission granted!'
+                                            : 'Permission denied. Please enable in Settings.',
                                         isError: !granted,
                                       );
                                     },
@@ -211,17 +223,23 @@ class _FCMTestScreenState extends State<_FCMTestScreenContent> {
                                 FutureBuilder<Map<String, dynamic>>(
                                   future: _fcmService.getPermissionStatus(),
                                   builder: (context, snapshot) {
-                                    if (!snapshot.hasData) return const SizedBox.shrink();
-                                    
+                                    if (!snapshot.hasData)
+                                      return const SizedBox.shrink();
+
                                     final status = snapshot.data!;
                                     return ExpansionTile(
                                       title: const Text('Detailed Status'),
                                       children: [
-                                        ...status.entries.map((e) => 
-                                          Padding(
-                                            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 4),
+                                        ...status.entries.map(
+                                          (e) => Padding(
+                                            padding: const EdgeInsets.symmetric(
+                                              horizontal: 16,
+                                              vertical: 4,
+                                            ),
                                             child: Row(
-                                              mainAxisAlignment: MainAxisAlignment.spaceBetween,
+                                              mainAxisAlignment:
+                                                  MainAxisAlignment
+                                                      .spaceBetween,
                                               children: [
                                                 Text(e.key),
                                                 Text(e.value.toString()),

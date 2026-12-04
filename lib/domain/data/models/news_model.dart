@@ -1,5 +1,5 @@
-import 'package:sotaynamduoc/domain/data/models/data_source_model.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/models/data_source_model.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
 
 class NewsModel {
   final String? id;

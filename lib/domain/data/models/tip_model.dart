@@ -1,4 +1,4 @@
-import 'package:sotaynamduoc/domain/data/models/category_model.dart';
+import 'package:codebase_app/domain/data/models/category_model.dart';
 
 class TipModel {
   final String? id;

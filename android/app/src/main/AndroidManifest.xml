@@ -17,7 +17,7 @@
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
     
     <application
-        android:label="sotaynamduoc"
+        android:label="codebase_app"
         android:name="${applicationName}"
         android:icon="@mipmap/ic_launcher">
         <activity
@@ -84,7 +84,7 @@
         <!-- Firebase Messaging Default Channel -->
         <meta-data
             android:name="com.google.firebase.messaging.default_notification_channel_id"
-            android:value="sotaynamduoc_channel" />
+            android:value="codebase_app_channel" />
         
         <!-- Firebase Messaging Default Icon -->
         <meta-data

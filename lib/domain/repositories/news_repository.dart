@@ -1,5 +1,5 @@
-import 'package:sotaynamduoc/domain/data/datasources/remote/news_remote_data_source.dart';
-import 'package:sotaynamduoc/domain/data/models/news_model.dart';
+import 'package:codebase_app/domain/data/datasources/remote/news_remote_data_source.dart';
+import 'package:codebase_app/domain/data/models/news_model.dart';
 
 class NewsRepository {
   final NewsRemoteDataSource remoteDataSource;

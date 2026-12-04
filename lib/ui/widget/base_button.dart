@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
 
 class BaseButton extends StatelessWidget {
   final String? title;
@@ -34,15 +34,6 @@ class BaseButton extends StatelessWidget {
     this.title,
   });
 
-
-
-
-
-
-
-
-
-
   @override
   Widget build(BuildContext context) {
     BorderRadius? borderRadiusInWell = BorderRadius.circular(0);
@@ -52,12 +43,16 @@ class BaseButton extends StatelessWidget {
     return Container(
       margin: margin ?? EdgeInsets.zero,
       alignment: alignment,
-      decoration: decoration ??
+      decoration:
+          decoration ??
           BoxDecoration(
-              gradient: backgroundColor == null ? AppColors.baseColorGradient : null,
-              color: backgroundColor ?? Colors.white,
-              border: Border.all(color: borderColor!),
-              borderRadius: BorderRadius.circular(borderRadius ?? 10)),
+            gradient: backgroundColor == null
+                ? AppColors.baseColorGradient
+                : null,
+            color: backgroundColor ?? Colors.white,
+            border: Border.all(color: borderColor!),
+            borderRadius: BorderRadius.circular(borderRadius ?? 10),
+          ),
       child: Material(
         color: Colors.transparent,
         child: InkWell(
@@ -67,11 +62,13 @@ class BaseButton extends StatelessWidget {
             onTap?.call();
           },
           child: Container(
-              alignment: wrapChild ? null : Alignment.center,
-              width: width,
-              height: height,
-              padding: padding ?? EdgeInsets.symmetric(vertical: 12, horizontal: 10),
-              child: renderChild()),
+            alignment: wrapChild ? null : Alignment.center,
+            width: width,
+            height: height,
+            padding:
+                padding ?? EdgeInsets.symmetric(vertical: 12, horizontal: 10),
+            child: renderChild(),
+          ),
         ),
       ),
     );

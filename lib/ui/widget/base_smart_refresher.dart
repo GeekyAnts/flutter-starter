@@ -1,6 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/res/resources.dart';
+import 'package:codebase_app/res/resources.dart';
 import 'package:pull_to_refresh/pull_to_refresh.dart';
 
 class CustomSmartRefresher extends StatelessWidget {

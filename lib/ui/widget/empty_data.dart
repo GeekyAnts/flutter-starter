@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:sotaynamduoc/gen/assets.gen.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/res/dimens.dart';
-import 'package:sotaynamduoc/ui/widget/custom_text_label.dart';
+import 'package:codebase_app/gen/assets.gen.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/res/dimens.dart';
+import 'package:codebase_app/ui/widget/custom_text_label.dart';
 
 class EmptyData extends StatelessWidget {
   const EmptyData({super.key});

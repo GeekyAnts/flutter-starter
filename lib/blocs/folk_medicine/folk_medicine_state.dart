@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:sotaynamduoc/domain/data/models/folk_medicine_model.dart';
+import 'package:codebase_app/domain/data/models/folk_medicine_model.dart';
 
 abstract class FolkMedicineState extends Equatable {
   const FolkMedicineState();
@@ -78,4 +78,4 @@ class FolkMedicineEmpty extends FolkMedicineState {
 
   @override
   List<Object> get props => [message];
-} 
+}

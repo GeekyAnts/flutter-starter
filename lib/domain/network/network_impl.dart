@@ -2,10 +2,10 @@ import 'dart:async';
 import 'dart:io';
 import 'package:dio/dio.dart';
 import 'package:flutter/foundation.dart';
-import 'package:sotaynamduoc/domain/network/network.dart';
-import 'package:sotaynamduoc/utils/shared_preference.dart';
-import 'package:sotaynamduoc/utils/navigator.dart';
-import 'package:sotaynamduoc/routes.dart';
+import 'package:codebase_app/domain/network/network.dart';
+import 'package:codebase_app/utils/shared_preference.dart';
+import 'package:codebase_app/utils/navigator.dart';
+import 'package:codebase_app/routes.dart';
 
 class Network {
   static const int DEFAULT_TIMEOUT = 30000; // Tăng timeout lên 30 giây

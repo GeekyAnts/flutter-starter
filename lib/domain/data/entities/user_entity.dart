@@ -1,5 +1,5 @@
 import 'package:intl/intl.dart';
-import 'package:sotaynamduoc/domain/data/entities/entities.dart';
+import 'package:codebase_app/domain/data/entities/entities.dart';
 import 'base_entity.dart';
 
 class UserEntity extends BaseEntity {

@@ -1,4 +1,4 @@
-import 'package:sotaynamduoc/domain/data/entities/category_entity.dart';
+import 'package:codebase_app/domain/data/entities/category_entity.dart';
 
 class CategoryModel extends CategoryEntity {
   CategoryModel({

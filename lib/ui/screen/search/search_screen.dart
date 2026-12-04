@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/ui/screen/search/search_body_screen.dart';
-import 'package:sotaynamduoc/ui/widget/base_appbar.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
-import 'package:sotaynamduoc/blocs/search/search.dart';
-import 'package:sotaynamduoc/injection_container.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/ui/screen/search/search_body_screen.dart';
+import 'package:codebase_app/ui/widget/base_appbar.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
+import 'package:codebase_app/blocs/search/search.dart';
+import 'package:codebase_app/injection_container.dart';
 
 class SearchScreen extends StatefulWidget {
   const SearchScreen({super.key});

@@ -1,7 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/domain/repositories/news_repository.dart';
-import 'package:sotaynamduoc/blocs/news/news_event.dart';
-import 'package:sotaynamduoc/blocs/news/news_state.dart';
+import 'package:codebase_app/domain/repositories/news_repository.dart';
+import 'package:codebase_app/blocs/news/news_event.dart';
+import 'package:codebase_app/blocs/news/news_state.dart';
 
 class NewsBloc extends Bloc<NewsEvent, NewsState> {
   final NewsRepository newsRepository;

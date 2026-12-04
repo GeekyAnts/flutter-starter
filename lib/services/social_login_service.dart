@@ -1,9 +1,9 @@
 import 'package:app_tracking_transparency/app_tracking_transparency.dart';
 import 'package:google_sign_in/google_sign_in.dart';
 import 'package:flutter_facebook_auth/flutter_facebook_auth.dart';
-import 'package:sotaynamduoc/config/google_signin_config.dart';
+import 'package:codebase_app/config/google_signin_config.dart';
 import 'dart:io';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
 
 class SocialLoginService {
   static final GoogleSignIn _googleSignIn = GoogleSignInConfig.googleSignIn;

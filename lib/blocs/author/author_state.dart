@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
 
 abstract class AuthorState extends Equatable {
   const AuthorState();
@@ -59,4 +59,4 @@ class AuthorError extends AuthorState {
 
   @override
   List<Object?> get props => [message];
-} 
+}

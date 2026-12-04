@@ -1,4 +1,4 @@
-import 'package:sotaynamduoc/domain/data/entities/base_entity.dart';
+import 'package:codebase_app/domain/data/entities/base_entity.dart';
 
 class VerifyPINModel extends BaseEntity {
   String? code;

@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:sotaynamduoc/domain/data/models/tip_model.dart';
+import 'package:codebase_app/domain/data/models/tip_model.dart';
 
 abstract class TipState extends Equatable {
   const TipState();

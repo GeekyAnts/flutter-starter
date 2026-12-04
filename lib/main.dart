@@ -3,15 +3,15 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_dotenv/flutter_dotenv.dart';
 import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
-import 'package:sotaynamduoc/blocs/cubit.dart';
-import 'package:sotaynamduoc/blocs/discovery/discovery_bloc.dart';
-import 'package:sotaynamduoc/domain/repositories/repositories.dart';
-import 'package:sotaynamduoc/domain/repositories/fcm_repository.dart';
-import 'package:sotaynamduoc/ui/app.dart';
-import 'package:sotaynamduoc/utils/shared_preference.dart';
-import 'package:sotaynamduoc/injection_container.dart' as getIt;
-import 'package:sotaynamduoc/services/fcm_service.dart';
-import 'package:sotaynamduoc/firebase_options.dart';
+import 'package:codebase_app/blocs/cubit.dart';
+import 'package:codebase_app/blocs/discovery/discovery_bloc.dart';
+import 'package:codebase_app/domain/repositories/repositories.dart';
+import 'package:codebase_app/domain/repositories/fcm_repository.dart';
+import 'package:codebase_app/ui/app.dart';
+import 'package:codebase_app/utils/shared_preference.dart';
+import 'package:codebase_app/injection_container.dart' as getIt;
+import 'package:codebase_app/services/fcm_service.dart';
+import 'package:codebase_app/firebase_options.dart';
 
 // Global FCMService instance
 late FCMService fcmService;

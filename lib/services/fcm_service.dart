@@ -3,9 +3,9 @@ import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter_local_notifications/flutter_local_notifications.dart';
 import 'package:get_storage/get_storage.dart';
-import 'package:sotaynamduoc/services/api_service.dart';
-import 'package:sotaynamduoc/utils/shared_preference.dart';
-import 'package:sotaynamduoc/domain/repositories/fcm_repository.dart';
+import 'package:codebase_app/services/api_service.dart';
+import 'package:codebase_app/utils/shared_preference.dart';
+import 'package:codebase_app/domain/repositories/fcm_repository.dart';
 
 /// Background message handler - must be a top-level function
 @pragma('vm:entry-point')
@@ -27,7 +27,7 @@ class FCMService {
   final GetStorage _storage = GetStorage();
 
   // Notification channels
-  static const String _channelId = 'sotaynamduoc_channel';
+  static const String _channelId = 'codebase_app_channel';
   static const String _channelName = 'Sổ Tay Nam Dược';
   static const String _channelDescription =
       'Thông báo từ ứng dụng Sổ Tay Nam Dược';

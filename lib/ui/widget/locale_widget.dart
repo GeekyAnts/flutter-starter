@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/language_cubit.dart';
+import 'package:codebase_app/blocs/language_cubit.dart';
 
 class LocaleWidget extends StatelessWidget {
   final Widget Function(String) builder;

@@ -1,4 +1,4 @@
-import 'package:sotaynamduoc/domain/data/entities/auth_entity.dart';
+import 'package:codebase_app/domain/data/entities/auth_entity.dart';
 
 class AuthModel extends AuthEntity {
   AuthModel.fromJson(super.json) : super.fromJson();

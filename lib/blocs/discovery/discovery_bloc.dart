@@ -1,10 +1,10 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/domain/repositories/news_repository.dart';
-import 'package:sotaynamduoc/domain/repositories/category_repository.dart';
-import 'package:sotaynamduoc/domain/repositories/herbal_repository.dart';
-import 'package:sotaynamduoc/domain/repositories/author_repository.dart';
-import 'package:sotaynamduoc/blocs/discovery/discovery_event.dart';
-import 'package:sotaynamduoc/blocs/discovery/discovery_state.dart';
+import 'package:codebase_app/domain/repositories/news_repository.dart';
+import 'package:codebase_app/domain/repositories/category_repository.dart';
+import 'package:codebase_app/domain/repositories/herbal_repository.dart';
+import 'package:codebase_app/domain/repositories/author_repository.dart';
+import 'package:codebase_app/blocs/discovery/discovery_event.dart';
+import 'package:codebase_app/blocs/discovery/discovery_state.dart';
 
 import '../../domain/data/models/models.dart';
 

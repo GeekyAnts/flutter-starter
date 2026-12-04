@@ -1,5 +1,5 @@
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/domain/network/network.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/domain/network/network.dart';
 
 class CategoryRemoteDataSource {
   final Network network;

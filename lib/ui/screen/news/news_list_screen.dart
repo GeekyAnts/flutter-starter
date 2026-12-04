@@ -2,14 +2,14 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:scale_size/scale_size.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/domain/data/models/news_model.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/ui/widget/base_appbar.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
-import 'package:sotaynamduoc/blocs/news/news.dart';
-import 'package:sotaynamduoc/ui/screen/news/news_detail_screen.dart';
-import 'package:sotaynamduoc/utils/shared_preference.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/domain/data/models/news_model.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/ui/widget/base_appbar.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
+import 'package:codebase_app/blocs/news/news.dart';
+import 'package:codebase_app/ui/screen/news/news_detail_screen.dart';
+import 'package:codebase_app/utils/shared_preference.dart';
 
 enum CardViewType { row, column }
 

@@ -1,5 +1,5 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/utils/shared_preference.dart';
+import 'package:codebase_app/utils/shared_preference.dart';
 
 class LanguageCubit extends Cubit<String> {
   LanguageCubit(super.language);

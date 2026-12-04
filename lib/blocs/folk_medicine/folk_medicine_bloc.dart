@@ -1,7 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/domain/repositories/folk_medicine_repository.dart';
-import 'package:sotaynamduoc/blocs/folk_medicine/folk_medicine_event.dart';
-import 'package:sotaynamduoc/blocs/folk_medicine/folk_medicine_state.dart';
+import 'package:codebase_app/domain/repositories/folk_medicine_repository.dart';
+import 'package:codebase_app/blocs/folk_medicine/folk_medicine_event.dart';
+import 'package:codebase_app/blocs/folk_medicine/folk_medicine_state.dart';
 
 class FolkMedicineBloc extends Bloc<FolkMedicineEvent, FolkMedicineState> {
   final FolkMedicineRepository folkMedicineRepository;

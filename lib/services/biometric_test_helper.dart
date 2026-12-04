@@ -1,5 +1,5 @@
 import 'package:flutter/foundation.dart';
-import 'package:sotaynamduoc/services/biometric_auth_service.dart';
+import 'package:codebase_app/services/biometric_auth_service.dart';
 
 /// Helper class để test secure storage và biometric functionality
 /// Chỉ hoạt động trong debug mode

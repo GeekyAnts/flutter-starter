@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/ui/screen/library/library_body_screen.dart';
-import 'package:sotaynamduoc/ui/widget/base_appbar.dart';
-import 'package:sotaynamduoc/ui/widget/base_screen.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/ui/screen/library/library_body_screen.dart';
+import 'package:codebase_app/ui/widget/base_appbar.dart';
+import 'package:codebase_app/ui/widget/base_screen.dart';
 
 class LibraryScreen extends StatelessWidget {
   const LibraryScreen({super.key});

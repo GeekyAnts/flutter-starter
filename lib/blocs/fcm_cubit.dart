@@ -1,7 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base.dart';
-import 'package:sotaynamduoc/blocs/utils.dart';
-import 'package:sotaynamduoc/domain/repositories/fcm_repository.dart';
+import 'package:codebase_app/blocs/base_bloc/base.dart';
+import 'package:codebase_app/blocs/utils.dart';
+import 'package:codebase_app/domain/repositories/fcm_repository.dart';
 
 class FcmCubit extends Cubit<BaseState> {
   final FcmRepository repository;

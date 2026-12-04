@@ -1,15 +1,15 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base.dart';
-import 'package:sotaynamduoc/blocs/utils.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/domain/repositories/fcm_repository.dart';
-import 'package:sotaynamduoc/domain/repositories/repositories.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/utils/shared_preference.dart';
-import 'package:sotaynamduoc/services/social_login_service.dart';
-import 'package:sotaynamduoc/services/biometric_auth_service.dart';
-import 'package:sotaynamduoc/services/fcm_service.dart';
-import 'package:sotaynamduoc/injection_container.dart' as getIt;
+import 'package:codebase_app/blocs/base_bloc/base.dart';
+import 'package:codebase_app/blocs/utils.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/domain/repositories/fcm_repository.dart';
+import 'package:codebase_app/domain/repositories/repositories.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/utils/shared_preference.dart';
+import 'package:codebase_app/services/social_login_service.dart';
+import 'package:codebase_app/services/biometric_auth_service.dart';
+import 'package:codebase_app/services/fcm_service.dart';
+import 'package:codebase_app/injection_container.dart' as getIt;
 
 class AuthCubit extends Cubit<BaseState> {
   final AuthRepository repository;

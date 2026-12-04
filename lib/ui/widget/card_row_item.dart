@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/svg.dart';
 import 'package:scale_size/scale_size.dart';
-import 'package:sotaynamduoc/domain/network/api_constant.dart';
-import 'package:sotaynamduoc/gen/assets.gen.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/res/dimens.dart';
-import 'package:sotaynamduoc/ui/widget/base_network_image.dart';
-import 'package:sotaynamduoc/ui/widget/custom_text_label.dart';
-import 'package:sotaynamduoc/utils/common.dart';
+import 'package:codebase_app/domain/network/api_constant.dart';
+import 'package:codebase_app/gen/assets.gen.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/res/dimens.dart';
+import 'package:codebase_app/ui/widget/base_network_image.dart';
+import 'package:codebase_app/ui/widget/custom_text_label.dart';
+import 'package:codebase_app/utils/common.dart';
 
 class CardRowItemWidget extends StatelessWidget {
   final Function() onTap;

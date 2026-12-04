@@ -5,7 +5,7 @@
 ### 📱 BƯỚC 1: Check App Logs (2 phút)
 
 ```bash
-cd /Users/username/develops/base_app/sotaynamduoc
+cd /Users/username/develops/base_app/codebase_app
 flutter run
 ```
 
@@ -31,7 +31,7 @@ FCM Token: null
 **Đây là cách NHANH NHẤT để biết vấn đề:**
 
 1. Copy FCM Token từ app logs (dòng `FCM Token: ...`)
-2. Mở: https://console.firebase.google.com/project/sotaynamduoc/notification
+2. Mở: https://console.firebase.google.com/project/codebase_app/notification
 3. Click "Send your first message" hoặc "New notification"
 4. Title: `Test`
 5. Body: `Testing`
@@ -106,8 +106,8 @@ cd /Users/username/develops/base_app/codebase-admin
 **Fix:**
 1. Check `.env` file:
    ```
-   FIREBASE_PROJECT_ID=sotaynamduoc
-   FIREBASE_CLIENT_EMAIL=firebase-adminsdk-xxx@sotaynamduoc.iam.gserviceaccount.com
+   FIREBASE_PROJECT_ID=codebase_app
+   FIREBASE_CLIENT_EMAIL=firebase-adminsdk-xxx@codebase_app.iam.gserviceaccount.com
    FIREBASE_PRIVATE_KEY="-----BEGIN PRIVATE KEY-----\n...\n-----END PRIVATE KEY-----\n"
    ```
 2. Restart backend: `npm run start`

@@ -1,5 +1,5 @@
-import 'package:sotaynamduoc/domain/data/datasources/remote/fcm_remote_data_source.dart';
-import 'package:sotaynamduoc/domain/data/models/fcm_token_model.dart';
+import 'package:codebase_app/domain/data/datasources/remote/fcm_remote_data_source.dart';
+import 'package:codebase_app/domain/data/models/fcm_token_model.dart';
 
 class FcmRepository {
   FcmRemoteDataSource remoteDataSource;

@@ -18,7 +18,7 @@ cd /Users/username/develops/base_app/codebase-admin
 **Nếu thấy dòng ❌:**
 1. Check file `.env` có đầy đủ:
    ```
-   FIREBASE_PROJECT_ID=sotaynamduoc
+   FIREBASE_PROJECT_ID=codebase_app
    FIREBASE_CLIENT_EMAIL=...
    FIREBASE_PRIVATE_KEY=...
    ```
@@ -31,7 +31,7 @@ cd /Users/username/develops/base_app/codebase-admin
 **Chạy app và xem logs:**
 
 ```bash
-cd /Users/username/develops/base_app/sotaynamduoc
+cd /Users/username/develops/base_app/codebase_app
 flutter run
 ```
 
@@ -67,7 +67,7 @@ FCM Token: <very_long_token>  # Token này rất quan trọng!
 #### Option A: Từ Firebase Console (Recommended để test)
 
 1. Mở Firebase Console: https://console.firebase.google.com
-2. Project: `sotaynamduoc`
+2. Project: `codebase_app`
 3. Cloud Messaging → Send test message
 4. Enter FCM token (from Step 2)
 5. Title: `Test từ Firebase Console`
@@ -100,7 +100,7 @@ curl -X POST http://127.0.0.1:4000/notifications/fcm/send-token \
 ```json
 {
   "success": true,
-  "messageId": "projects/sotaynamduoc/messages/..."
+  "messageId": "projects/codebase_app/messages/..."
 }
 ```
 
@@ -187,7 +187,7 @@ curl -X POST http://127.0.0.1:4000/notifications/fcm/send-topic \
 - [ ] Xcode → Target → Signing & Capabilities → Push Notifications enabled
 - [ ] Info.plist có `<string>remote-notification</string>` trong UIBackgroundModes
 - [ ] APNS Certificate uploaded to Firebase Console
-- [ ] Bundle ID match với Firebase config: `com.example.sotaynamduoc`
+- [ ] Bundle ID match với Firebase config: `com.example.codebase_app`
 - [ ] App được build với correct provisioning profile
 
 #### Android Checklist:

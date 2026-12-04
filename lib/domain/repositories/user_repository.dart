@@ -1,11 +1,14 @@
-import 'package:sotaynamduoc/domain/data/datasources/datasource.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/datasources/datasource.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
 
 class UserRepository {
   final UserLocalDataSource userLocalDataSource;
   final UserRemoteDataSource userRemoteDataSource;
 
-  UserRepository({required this.userLocalDataSource, required this.userRemoteDataSource});
+  UserRepository({
+    required this.userLocalDataSource,
+    required this.userRemoteDataSource,
+  });
 
   Future<UserModel> getUserInfo() async {
     UserModel? userModel;

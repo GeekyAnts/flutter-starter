@@ -1,5 +1,5 @@
 import 'dart:convert';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class FolkMedicineLocalDataSource {
@@ -12,7 +12,9 @@ class FolkMedicineLocalDataSource {
       String? data = prefs.getString(_folkMedicinesKey);
       if (data != null) {
         List<dynamic> jsonList = json.decode(data);
-        return jsonList.map((json) => FolkMedicineModel.fromJson(json)).toList();
+        return jsonList
+            .map((json) => FolkMedicineModel.fromJson(json))
+            .toList();
       }
       return null;
     } catch (e) {
@@ -23,7 +25,9 @@ class FolkMedicineLocalDataSource {
   Future<bool> saveFolkMedicines(List<FolkMedicineModel> folkMedicines) async {
     try {
       SharedPreferences prefs = await SharedPreferences.getInstance();
-      List<Map<String, dynamic>> jsonList = folkMedicines.map((medicine) => medicine.toJson()).toList();
+      List<Map<String, dynamic>> jsonList = folkMedicines
+          .map((medicine) => medicine.toJson())
+          .toList();
       return await prefs.setString(_folkMedicinesKey, json.encode(jsonList));
     } catch (e) {
       return false;
@@ -63,4 +67,4 @@ class FolkMedicineLocalDataSource {
       return false;
     }
   }
-} 
+}

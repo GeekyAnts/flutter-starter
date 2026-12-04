@@ -1,7 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/domain/repositories/author_repository.dart';
-import 'package:sotaynamduoc/blocs/author/author_event.dart';
-import 'package:sotaynamduoc/blocs/author/author_state.dart';
+import 'package:codebase_app/domain/repositories/author_repository.dart';
+import 'package:codebase_app/blocs/author/author_event.dart';
+import 'package:codebase_app/blocs/author/author_state.dart';
 
 class AuthorBloc extends Bloc<AuthorEvent, AuthorState> {
   final AuthorRepository repository;

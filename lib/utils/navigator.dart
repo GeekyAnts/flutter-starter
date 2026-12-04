@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/gen/i18n/locales/app_localizations.dart';
-import 'package:sotaynamduoc/routes.dart';
-import 'package:sotaynamduoc/ui/widget/custom_dialog.dart';
+import 'package:codebase_app/gen/i18n/locales/app_localizations.dart';
+import 'package:codebase_app/routes.dart';
+import 'package:codebase_app/ui/widget/custom_dialog.dart';
 
 class NavigationService {
   NavigationService._internal();

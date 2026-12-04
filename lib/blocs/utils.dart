@@ -1,4 +1,4 @@
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
 
 class BlocUtils {
   static String getMessageError(dynamic exception) {

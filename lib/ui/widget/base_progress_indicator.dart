@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/res/colors.dart';
+import 'package:codebase_app/res/colors.dart';
 
 class BaseProgressIndicator extends StatefulWidget {
   final double? size;

@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/auth/auth_cubit.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base_state.dart';
-import 'package:sotaynamduoc/domain/repositories/repositories.dart';
-import 'package:sotaynamduoc/injection_container.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/ui/screen/auth/confirm_pin_screen.dart';
+import 'package:codebase_app/blocs/auth/auth_cubit.dart';
+import 'package:codebase_app/blocs/base_bloc/base_state.dart';
+import 'package:codebase_app/domain/repositories/repositories.dart';
+import 'package:codebase_app/injection_container.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/ui/screen/auth/confirm_pin_screen.dart';
 
 class ForgotPasswordScreen extends StatelessWidget {
   const ForgotPasswordScreen({super.key});

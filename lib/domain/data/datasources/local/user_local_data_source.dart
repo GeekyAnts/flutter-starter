@@ -1,5 +1,5 @@
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/utils/shared_preference.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/utils/shared_preference.dart';
 
 class UserLocalDataSource {
   Future<UserModel?> getUserInfo() {

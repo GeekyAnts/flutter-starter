@@ -1,5 +1,5 @@
 import 'dart:convert';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 class CategoryLocalDataSource {
@@ -22,7 +22,9 @@ class CategoryLocalDataSource {
   Future<bool> saveCategories(List<CategoryModel> categories) async {
     try {
       SharedPreferences prefs = await SharedPreferences.getInstance();
-      List<Map<String, dynamic>> jsonList = categories.map((category) => category.toJson()).toList();
+      List<Map<String, dynamic>> jsonList = categories
+          .map((category) => category.toJson())
+          .toList();
       return await prefs.setString(_categoriesKey, json.encode(jsonList));
     } catch (e) {
       return false;
@@ -37,4 +39,4 @@ class CategoryLocalDataSource {
       return false;
     }
   }
-} 
+}

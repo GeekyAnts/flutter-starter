@@ -175,7 +175,7 @@ Khi gửi notification từ backend, check logs:
 
 4. **Notification channel (Android)**
    - Channel được tạo tự động khi app khởi động
-   - Channel ID: `sotaynamduoc_channel`
+   - Channel ID: `codebase_app_channel`
    - Check trong code: `_initializeLocalNotifications()`
 
 5. **APNS Certificate (iOS)**

@@ -1,9 +1,9 @@
 import 'dart:convert';
 
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/gen/i18n/locales/app_localizations.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/gen/i18n/locales/app_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:sotaynamduoc/ui/screen/news/news_list_screen.dart';
+import 'package:codebase_app/ui/screen/news/news_list_screen.dart';
 
 class SPrefCache {
   // share preference key

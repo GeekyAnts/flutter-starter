@@ -1,4 +1,4 @@
-import 'package:sotaynamduoc/domain/data/models/user_model.dart';
+import 'package:codebase_app/domain/data/models/user_model.dart';
 
 import 'base_entity.dart';
 

@@ -1,8 +1,8 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base.dart';
-import 'package:sotaynamduoc/blocs/utils.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/domain/repositories/repositories.dart';
+import 'package:codebase_app/blocs/base_bloc/base.dart';
+import 'package:codebase_app/blocs/utils.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/domain/repositories/repositories.dart';
 
 class CategoryCubit extends Cubit<BaseState> {
   final CategoryRepository repository;

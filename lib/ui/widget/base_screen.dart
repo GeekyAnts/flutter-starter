@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/user_interaction_cubit.dart';
-import 'package:sotaynamduoc/domain/data/enums/enums.dart';
-import 'package:sotaynamduoc/gen/assets.gen.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/ui/widget/custom_text_label.dart';
+import 'package:codebase_app/blocs/user_interaction_cubit.dart';
+import 'package:codebase_app/domain/data/enums/enums.dart';
+import 'package:codebase_app/gen/assets.gen.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/ui/widget/custom_text_label.dart';
 import 'package:scale_size/scale_size.dart';
 
 class BaseScreen extends StatelessWidget {

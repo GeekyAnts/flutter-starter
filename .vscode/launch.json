@@ -5,7 +5,7 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Debug - sotaynamduoc",
+            "name": "Debug - codebase_app",
             "request": "launch",
             "type": "dart",
             "flutterMode": "debug",
@@ -16,7 +16,7 @@
             "console": "debugConsole"
         },
         {
-            "name": "Profile - sotaynamduoc",
+            "name": "Profile - codebase_app",
             "request": "launch",
             "type": "dart",
             "flutterMode": "profile",
@@ -27,7 +27,7 @@
             "console": "debugConsole"
         },
         {
-            "name": "Release - sotaynamduoc",
+            "name": "Release - codebase_app",
             "request": "launch",
             "type": "dart",
             "flutterMode": "release",
@@ -38,7 +38,7 @@
             "console": "debugConsole"
         },
         {
-            "name": "Debug (Hot Reload) - sotaynamduoc",
+            "name": "Debug (Hot Reload) - codebase_app",
             "request": "launch",
             "type": "dart",
             "flutterMode": "debug",
@@ -50,7 +50,7 @@
             "console": "debugConsole"
         },
         {
-            "name": "Debug Web - sotaynamduoc",
+            "name": "Debug Web - codebase_app",
             "request": "launch",
             "type": "dart",
             "flutterMode": "debug",
@@ -63,7 +63,7 @@
             "console": "debugConsole"
         },
         {
-            "name": "Profile Web - sotaynamduoc",
+            "name": "Profile Web - codebase_app",
             "request": "launch",
             "type": "dart",
             "flutterMode": "profile",

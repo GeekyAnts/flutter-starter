@@ -18,10 +18,8 @@ class AppLocalizations {
   static AppLocalizations? _current;
 
   static AppLocalizations get current {
-    assert(
-      _current != null,
-      'No instance of AppLocalizations was loaded. Try to initialize the AppLocalizations delegate before accessing AppLocalizations.current.',
-    );
+    assert(_current != null,
+        'No instance of AppLocalizations was loaded. Try to initialize the AppLocalizations delegate before accessing AppLocalizations.current.');
     return _current!;
   }
 
@@ -43,10 +41,8 @@ class AppLocalizations {
 
   static AppLocalizations of(BuildContext context) {
     final instance = AppLocalizations.maybeOf(context);
-    assert(
-      instance != null,
-      'No instance of AppLocalizations present in the widget tree. Did you add AppLocalizations.delegate in localizationsDelegates?',
-    );
+    assert(instance != null,
+        'No instance of AppLocalizations present in the widget tree. Did you add AppLocalizations.delegate in localizationsDelegates?');
     return instance!;
   }
 
@@ -56,7 +52,12 @@ class AppLocalizations {
 
   /// `Sổ tay nam dược`
   String get appName {
-    return Intl.message('Sổ tay nam dược', name: 'appName', desc: '', args: []);
+    return Intl.message(
+      'Sổ tay nam dược',
+      name: 'appName',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đã có lỗi xảy ra. Vui lòng thử lại sau`
@@ -101,7 +102,12 @@ class AppLocalizations {
 
   /// `Tên đăng nhập`
   String get userName {
-    return Intl.message('Tên đăng nhập', name: 'userName', desc: '', args: []);
+    return Intl.message(
+      'Tên đăng nhập',
+      name: 'userName',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Vui lòng nhập tên đăng nhập`
@@ -116,7 +122,12 @@ class AppLocalizations {
 
   /// `Đăng nhập`
   String get login {
-    return Intl.message('Đăng nhập', name: 'login', desc: '', args: []);
+    return Intl.message(
+      'Đăng nhập',
+      name: 'login',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Phiên làm việc đã hết hạn. Vui lòng đăng nhập lại`
@@ -141,77 +152,152 @@ class AppLocalizations {
 
   /// `Đồng ý`
   String get agree {
-    return Intl.message('Đồng ý', name: 'agree', desc: '', args: []);
+    return Intl.message(
+      'Đồng ý',
+      name: 'agree',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đang tải...`
   String get loading {
-    return Intl.message('Đang tải...', name: 'loading', desc: '', args: []);
+    return Intl.message(
+      'Đang tải...',
+      name: 'loading',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đang lưu...`
   String get saving {
-    return Intl.message('Đang lưu...', name: 'saving', desc: '', args: []);
+    return Intl.message(
+      'Đang lưu...',
+      name: 'saving',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Xong`
   String get done {
-    return Intl.message('Xong', name: 'done', desc: '', args: []);
+    return Intl.message(
+      'Xong',
+      name: 'done',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Bỏ qua`
   String get skip {
-    return Intl.message('Bỏ qua', name: 'skip', desc: '', args: []);
+    return Intl.message(
+      'Bỏ qua',
+      name: 'skip',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Xin chào`
   String get hello {
-    return Intl.message('Xin chào', name: 'hello', desc: '', args: []);
+    return Intl.message(
+      'Xin chào',
+      name: 'hello',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Trang chủ`
   String get home {
-    return Intl.message('Trang chủ', name: 'home', desc: '', args: []);
+    return Intl.message(
+      'Trang chủ',
+      name: 'home',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Lịch sử`
   String get history {
-    return Intl.message('Lịch sử', name: 'history', desc: '', args: []);
+    return Intl.message(
+      'Lịch sử',
+      name: 'history',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Cài đặt`
   String get settings {
-    return Intl.message('Cài đặt', name: 'settings', desc: '', args: []);
+    return Intl.message(
+      'Cài đặt',
+      name: 'settings',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Bài viết`
   String get news {
-    return Intl.message('Bài viết', name: 'news', desc: '', args: []);
+    return Intl.message(
+      'Bài viết',
+      name: 'news',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Xem thêm`
   String get viewMore {
-    return Intl.message('Xem thêm', name: 'viewMore', desc: '', args: []);
+    return Intl.message(
+      'Xem thêm',
+      name: 'viewMore',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Ảnh`
   String get photo {
-    return Intl.message('Ảnh', name: 'photo', desc: '', args: []);
+    return Intl.message(
+      'Ảnh',
+      name: 'photo',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Xem tất cả`
   String get viewAll {
-    return Intl.message('Xem tất cả', name: 'viewAll', desc: '', args: []);
+    return Intl.message(
+      'Xem tất cả',
+      name: 'viewAll',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Chi tiết`
   String get detail {
-    return Intl.message('Chi tiết', name: 'detail', desc: '', args: []);
+    return Intl.message(
+      'Chi tiết',
+      name: 'detail',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thông báo`
   String get notification {
-    return Intl.message('Thông báo', name: 'notification', desc: '', args: []);
+    return Intl.message(
+      'Thông báo',
+      name: 'notification',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thông báo chung`
@@ -226,12 +312,22 @@ class AppLocalizations {
 
   /// `Chưa đọc`
   String get unread {
-    return Intl.message('Chưa đọc', name: 'unread', desc: '', args: []);
+    return Intl.message(
+      'Chưa đọc',
+      name: 'unread',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đã đọc`
   String get read {
-    return Intl.message('Đã đọc', name: 'read', desc: '', args: []);
+    return Intl.message(
+      'Đã đọc',
+      name: 'read',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đánh dấu đã đọc`
@@ -306,27 +402,52 @@ class AppLocalizations {
 
   /// `Giao diện`
   String get theme {
-    return Intl.message('Giao diện', name: 'theme', desc: '', args: []);
+    return Intl.message(
+      'Giao diện',
+      name: 'theme',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thư viện`
   String get library {
-    return Intl.message('Thư viện', name: 'library', desc: '', args: []);
+    return Intl.message(
+      'Thư viện',
+      name: 'library',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Bài thuốc`
   String get medicine {
-    return Intl.message('Bài thuốc', name: 'medicine', desc: '', args: []);
+    return Intl.message(
+      'Bài thuốc',
+      name: 'medicine',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thầy thuốc`
   String get teacher {
-    return Intl.message('Thầy thuốc', name: 'teacher', desc: '', args: []);
+    return Intl.message(
+      'Thầy thuốc',
+      name: 'teacher',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thảo dược`
   String get herbal {
-    return Intl.message('Thảo dược', name: 'herbal', desc: '', args: []);
+    return Intl.message(
+      'Thảo dược',
+      name: 'herbal',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Bài thuốc nổi bật`
@@ -431,12 +552,22 @@ class AppLocalizations {
 
   /// `Lượt xem`
   String get viewCount {
-    return Intl.message('Lượt xem', name: 'viewCount', desc: '', args: []);
+    return Intl.message(
+      'Lượt xem',
+      name: 'viewCount',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Lượt thích`
   String get likeCount {
-    return Intl.message('Lượt thích', name: 'likeCount', desc: '', args: []);
+    return Intl.message(
+      'Lượt thích',
+      name: 'likeCount',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Không có dữ liệu`
@@ -451,27 +582,52 @@ class AppLocalizations {
 
   /// `Thử lại`
   String get retry {
-    return Intl.message('Thử lại', name: 'retry', desc: '', args: []);
+    return Intl.message(
+      'Thử lại',
+      name: 'retry',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đăng xuất`
   String get logout {
-    return Intl.message('Đăng xuất', name: 'logout', desc: '', args: []);
+    return Intl.message(
+      'Đăng xuất',
+      name: 'logout',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Chia sẻ`
   String get share {
-    return Intl.message('Chia sẻ', name: 'share', desc: '', args: []);
+    return Intl.message(
+      'Chia sẻ',
+      name: 'share',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Quay lại`
   String get back {
-    return Intl.message('Quay lại', name: 'back', desc: '', args: []);
+    return Intl.message(
+      'Quay lại',
+      name: 'back',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đóng`
   String get close {
-    return Intl.message('Đóng', name: 'close', desc: '', args: []);
+    return Intl.message(
+      'Đóng',
+      name: 'close',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đăng nhập thành công!`
@@ -486,7 +642,12 @@ class AppLocalizations {
 
   /// `Mật khẩu`
   String get password {
-    return Intl.message('Mật khẩu', name: 'password', desc: '', args: []);
+    return Intl.message(
+      'Mật khẩu',
+      name: 'password',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Quên mật khẩu?`
@@ -501,7 +662,12 @@ class AppLocalizations {
 
   /// `Đăng ký`
   String get register {
-    return Intl.message('Đăng ký', name: 'register', desc: '', args: []);
+    return Intl.message(
+      'Đăng ký',
+      name: 'register',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đăng nhập bằng Google`
@@ -526,7 +692,12 @@ class AppLocalizations {
 
   /// `hoặc`
   String get or {
-    return Intl.message('hoặc', name: 'or', desc: '', args: []);
+    return Intl.message(
+      'hoặc',
+      name: 'or',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Chưa có tài khoản?`
@@ -551,12 +722,22 @@ class AppLocalizations {
 
   /// `Đăng ký`
   String get signUp {
-    return Intl.message('Đăng ký', name: 'signUp', desc: '', args: []);
+    return Intl.message(
+      'Đăng ký',
+      name: 'signUp',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Email`
   String get email {
-    return Intl.message('Email', name: 'email', desc: '', args: []);
+    return Intl.message(
+      'Email',
+      name: 'email',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Xác nhận mật khẩu`
@@ -571,7 +752,12 @@ class AppLocalizations {
 
   /// `Họ và tên`
   String get fullName {
-    return Intl.message('Họ và tên', name: 'fullName', desc: '', args: []);
+    return Intl.message(
+      'Họ và tên',
+      name: 'fullName',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Số điện thoại`
@@ -836,12 +1022,22 @@ class AppLocalizations {
 
   /// `Gửi lại mã PIN`
   String get resend {
-    return Intl.message('Gửi lại mã PIN', name: 'resend', desc: '', args: []);
+    return Intl.message(
+      'Gửi lại mã PIN',
+      name: 'resend',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Xác thực`
   String get verify {
-    return Intl.message('Xác thực', name: 'verify', desc: '', args: []);
+    return Intl.message(
+      'Xác thực',
+      name: 'verify',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đã có lỗi xảy ra. Vui lòng thử lại sau`
@@ -856,7 +1052,12 @@ class AppLocalizations {
 
   /// `Thành công`
   String get success {
-    return Intl.message('Thành công', name: 'success', desc: '', args: []);
+    return Intl.message(
+      'Thành công',
+      name: 'success',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Cài đặt ứng dụng`
@@ -871,7 +1072,12 @@ class AppLocalizations {
 
   /// `Ngôn ngữ`
   String get language {
-    return Intl.message('Ngôn ngữ', name: 'language', desc: '', args: []);
+    return Intl.message(
+      'Ngôn ngữ',
+      name: 'language',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Chọn giao diện`
@@ -936,7 +1142,12 @@ class AppLocalizations {
 
   /// `Bảo mật`
   String get security {
-    return Intl.message('Bảo mật', name: 'security', desc: '', args: []);
+    return Intl.message(
+      'Bảo mật',
+      name: 'security',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Chỉnh sửa hồ sơ`
@@ -961,7 +1172,12 @@ class AppLocalizations {
 
   /// `Thông báo`
   String get notifications {
-    return Intl.message('Thông báo', name: 'notifications', desc: '', args: []);
+    return Intl.message(
+      'Thông báo',
+      name: 'notifications',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Trung tâm hỗ trợ`
@@ -1006,12 +1222,22 @@ class AppLocalizations {
 
   /// `Về ứng dụng`
   String get aboutApp {
-    return Intl.message('Về ứng dụng', name: 'aboutApp', desc: '', args: []);
+    return Intl.message(
+      'Về ứng dụng',
+      name: 'aboutApp',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Phiên bản`
   String get version {
-    return Intl.message('Phiên bản', name: 'version', desc: '', args: []);
+    return Intl.message(
+      'Phiên bản',
+      name: 'version',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đăng nhập bằng sinh trắc học`
@@ -1046,7 +1272,12 @@ class AppLocalizations {
 
   /// `Thiết lập`
   String get setup {
-    return Intl.message('Thiết lập', name: 'setup', desc: '', args: []);
+    return Intl.message(
+      'Thiết lập',
+      name: 'setup',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thiết lập sinh trắc học thành công`
@@ -1101,12 +1332,22 @@ class AppLocalizations {
 
   /// `Hủy`
   String get cancel {
-    return Intl.message('Hủy', name: 'cancel', desc: '', args: []);
+    return Intl.message(
+      'Hủy',
+      name: 'cancel',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Chào mừng đến`
   String get welcomeTo {
-    return Intl.message('Chào mừng đến', name: 'welcomeTo', desc: '', args: []);
+    return Intl.message(
+      'Chào mừng đến',
+      name: 'welcomeTo',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Kéo xuống để làm mới`
@@ -1121,17 +1362,32 @@ class AppLocalizations {
 
   /// `Có lỗi xảy ra`
   String get error {
-    return Intl.message('Có lỗi xảy ra', name: 'error', desc: '', args: []);
+    return Intl.message(
+      'Có lỗi xảy ra',
+      name: 'error',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thử lại`
   String get tryAgain {
-    return Intl.message('Thử lại', name: 'tryAgain', desc: '', args: []);
+    return Intl.message(
+      'Thử lại',
+      name: 'tryAgain',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Không có dữ liệu`
   String get empty {
-    return Intl.message('Không có dữ liệu', name: 'empty', desc: '', args: []);
+    return Intl.message(
+      'Không có dữ liệu',
+      name: 'empty',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Nhớ đăng nhập`
@@ -1326,17 +1582,32 @@ class AppLocalizations {
 
   /// `Mẹo vặt`
   String get tips {
-    return Intl.message('Mẹo vặt', name: 'tips', desc: '', args: []);
+    return Intl.message(
+      'Mẹo vặt',
+      name: 'tips',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Bạn có biết?`
   String get youKnow {
-    return Intl.message('Bạn có biết?', name: 'youKnow', desc: '', args: []);
+    return Intl.message(
+      'Bạn có biết?',
+      name: 'youKnow',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Khám phá`
   String get discovery {
-    return Intl.message('Khám phá', name: 'discovery', desc: '', args: []);
+    return Intl.message(
+      'Khám phá',
+      name: 'discovery',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Hôm nay bạn thấy thế nào?`
@@ -1371,7 +1642,12 @@ class AppLocalizations {
 
   /// `Phản hồi`
   String get feedback {
-    return Intl.message('Phản hồi', name: 'feedback', desc: '', args: []);
+    return Intl.message(
+      'Phản hồi',
+      name: 'feedback',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Chúng tôi rất mong nhận được ý kiến đóng góp từ bạn để cải thiện ứng dụng.`
@@ -1406,7 +1682,12 @@ class AppLocalizations {
 
   /// `Tiêu đề`
   String get feedbackTitle {
-    return Intl.message('Tiêu đề', name: 'feedbackTitle', desc: '', args: []);
+    return Intl.message(
+      'Tiêu đề',
+      name: 'feedbackTitle',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Nội dung`
@@ -1421,7 +1702,12 @@ class AppLocalizations {
 
   /// `Email`
   String get feedbackEmail {
-    return Intl.message('Email', name: 'feedbackEmail', desc: '', args: []);
+    return Intl.message(
+      'Email',
+      name: 'feedbackEmail',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Số điện thoại`
@@ -1436,7 +1722,12 @@ class AppLocalizations {
 
   /// `Họ và tên`
   String get feedbackName {
-    return Intl.message('Họ và tên', name: 'feedbackName', desc: '', args: []);
+    return Intl.message(
+      'Họ và tên',
+      name: 'feedbackName',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Gửi ẩn danh`
@@ -1481,7 +1772,12 @@ class AppLocalizations {
 
   /// `Lỗi`
   String get feedbackErrorTitle {
-    return Intl.message('Lỗi', name: 'feedbackErrorTitle', desc: '', args: []);
+    return Intl.message(
+      'Lỗi',
+      name: 'feedbackErrorTitle',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Vui lòng thử lại sau.`
@@ -1596,47 +1892,92 @@ class AppLocalizations {
 
   /// `Hồ sơ của tôi`
   String get myProfile {
-    return Intl.message('Hồ sơ của tôi', name: 'myProfile', desc: '', args: []);
+    return Intl.message(
+      'Hồ sơ của tôi',
+      name: 'myProfile',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Số điện thoại`
   String get phone {
-    return Intl.message('Số điện thoại', name: 'phone', desc: '', args: []);
+    return Intl.message(
+      'Số điện thoại',
+      name: 'phone',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Địa chỉ`
   String get address {
-    return Intl.message('Địa chỉ', name: 'address', desc: '', args: []);
+    return Intl.message(
+      'Địa chỉ',
+      name: 'address',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thành phố`
   String get city {
-    return Intl.message('Thành phố', name: 'city', desc: '', args: []);
+    return Intl.message(
+      'Thành phố',
+      name: 'city',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Tên đăng nhập`
   String get username {
-    return Intl.message('Tên đăng nhập', name: 'username', desc: '', args: []);
+    return Intl.message(
+      'Tên đăng nhập',
+      name: 'username',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Ngày tạo`
   String get createdAt {
-    return Intl.message('Ngày tạo', name: 'createdAt', desc: '', args: []);
+    return Intl.message(
+      'Ngày tạo',
+      name: 'createdAt',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Ngày cập nhật`
   String get updatedAt {
-    return Intl.message('Ngày cập nhật', name: 'updatedAt', desc: '', args: []);
+    return Intl.message(
+      'Ngày cập nhật',
+      name: 'updatedAt',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Vai trò`
   String get roles {
-    return Intl.message('Vai trò', name: 'roles', desc: '', args: []);
+    return Intl.message(
+      'Vai trò',
+      name: 'roles',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Quyền`
   String get permissions {
-    return Intl.message('Quyền', name: 'permissions', desc: '', args: []);
+    return Intl.message(
+      'Quyền',
+      name: 'permissions',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Lần đăng nhập cuối`
@@ -1661,7 +2002,12 @@ class AppLocalizations {
 
   /// `Lưu`
   String get save {
-    return Intl.message('Lưu', name: 'save', desc: '', args: []);
+    return Intl.message(
+      'Lưu',
+      name: 'save',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đổi ảnh đại diện`
@@ -1676,17 +2022,32 @@ class AppLocalizations {
 
   /// `Chọn ảnh`
   String get selectImage {
-    return Intl.message('Chọn ảnh', name: 'selectImage', desc: '', args: []);
+    return Intl.message(
+      'Chọn ảnh',
+      name: 'selectImage',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Máy ảnh`
   String get camera {
-    return Intl.message('Máy ảnh', name: 'camera', desc: '', args: []);
+    return Intl.message(
+      'Máy ảnh',
+      name: 'camera',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thư viện ảnh`
   String get gallery {
-    return Intl.message('Thư viện ảnh', name: 'gallery', desc: '', args: []);
+    return Intl.message(
+      'Thư viện ảnh',
+      name: 'gallery',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Cập nhật hồ sơ thành công`
@@ -1811,7 +2172,12 @@ class AppLocalizations {
 
   /// `Ngày sinh`
   String get birthDate {
-    return Intl.message('Ngày sinh', name: 'birthDate', desc: '', args: []);
+    return Intl.message(
+      'Ngày sinh',
+      name: 'birthDate',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Liên kết Facebook`
@@ -1866,57 +2232,112 @@ class AppLocalizations {
 
   /// `Tiểu sử`
   String get biography {
-    return Intl.message('Tiểu sử', name: 'biography', desc: '', args: []);
+    return Intl.message(
+      'Tiểu sử',
+      name: 'biography',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Sự nghiệp`
   String get career {
-    return Intl.message('Sự nghiệp', name: 'career', desc: '', args: []);
+    return Intl.message(
+      'Sự nghiệp',
+      name: 'career',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thành tựu`
   String get achievements {
-    return Intl.message('Thành tựu', name: 'achievements', desc: '', args: []);
+    return Intl.message(
+      'Thành tựu',
+      name: 'achievements',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đóng góp`
   String get contributions {
-    return Intl.message('Đóng góp', name: 'contributions', desc: '', args: []);
+    return Intl.message(
+      'Đóng góp',
+      name: 'contributions',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Tác phẩm`
   String get works {
-    return Intl.message('Tác phẩm', name: 'works', desc: '', args: []);
+    return Intl.message(
+      'Tác phẩm',
+      name: 'works',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Triết lý`
   String get philosophy {
-    return Intl.message('Triết lý', name: 'philosophy', desc: '', args: []);
+    return Intl.message(
+      'Triết lý',
+      name: 'philosophy',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Di sản`
   String get legacy {
-    return Intl.message('Di sản', name: 'legacy', desc: '', args: []);
+    return Intl.message(
+      'Di sản',
+      name: 'legacy',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Trích dẫn`
   String get quotes {
-    return Intl.message('Trích dẫn', name: 'quotes', desc: '', args: []);
+    return Intl.message(
+      'Trích dẫn',
+      name: 'quotes',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Giai thoại`
   String get anecdotes {
-    return Intl.message('Giai thoại', name: 'anecdotes', desc: '', args: []);
+    return Intl.message(
+      'Giai thoại',
+      name: 'anecdotes',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Danh hiệu`
   String get honors {
-    return Intl.message('Danh hiệu', name: 'honors', desc: '', args: []);
+    return Intl.message(
+      'Danh hiệu',
+      name: 'honors',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Tưởng niệm`
   String get memorials {
-    return Intl.message('Tưởng niệm', name: 'memorials', desc: '', args: []);
+    return Intl.message(
+      'Tưởng niệm',
+      name: 'memorials',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Tài liệu tham khảo`
@@ -1941,42 +2362,82 @@ class AppLocalizations {
 
   /// `Nơi sinh`
   String get birthPlace {
-    return Intl.message('Nơi sinh', name: 'birthPlace', desc: '', args: []);
+    return Intl.message(
+      'Nơi sinh',
+      name: 'birthPlace',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Nơi mất`
   String get deathPlace {
-    return Intl.message('Nơi mất', name: 'deathPlace', desc: '', args: []);
+    return Intl.message(
+      'Nơi mất',
+      name: 'deathPlace',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thời đại`
   String get era {
-    return Intl.message('Thời đại', name: 'era', desc: '', args: []);
+    return Intl.message(
+      'Thời đại',
+      name: 'era',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Triều đại`
   String get dynasty {
-    return Intl.message('Triều đại', name: 'dynasty', desc: '', args: []);
+    return Intl.message(
+      'Triều đại',
+      name: 'dynasty',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Chuyên môn`
   String get specialty {
-    return Intl.message('Chuyên môn', name: 'specialty', desc: '', args: []);
+    return Intl.message(
+      'Chuyên môn',
+      name: 'specialty',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Học trò`
   String get students {
-    return Intl.message('Học trò', name: 'students', desc: '', args: []);
+    return Intl.message(
+      'Học trò',
+      name: 'students',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Bí danh`
   String get alias {
-    return Intl.message('Bí danh', name: 'alias', desc: '', args: []);
+    return Intl.message(
+      'Bí danh',
+      name: 'alias',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Không có tên`
   String get noName {
-    return Intl.message('Không có tên', name: 'noName', desc: '', args: []);
+    return Intl.message(
+      'Không có tên',
+      name: 'noName',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Thông tin khoa học`
@@ -2041,7 +2502,12 @@ class AppLocalizations {
 
   /// `Họ`
   String get family {
-    return Intl.message('Họ', name: 'family', desc: '', args: []);
+    return Intl.message(
+      'Họ',
+      name: 'family',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Bộ phận sử dụng`
@@ -2076,12 +2542,22 @@ class AppLocalizations {
 
   /// `Sáng`
   String get light {
-    return Intl.message('Sáng', name: 'light', desc: '', args: []);
+    return Intl.message(
+      'Sáng',
+      name: 'light',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Tối`
   String get dark {
-    return Intl.message('Tối', name: 'dark', desc: '', args: []);
+    return Intl.message(
+      'Tối',
+      name: 'dark',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Không có thông tin`
@@ -2106,22 +2582,42 @@ class AppLocalizations {
 
   /// `Tất cả`
   String get all {
-    return Intl.message('Tất cả', name: 'all', desc: '', args: []);
+    return Intl.message(
+      'Tất cả',
+      name: 'all',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Phổ biến`
   String get popular {
-    return Intl.message('Phổ biến', name: 'popular', desc: '', args: []);
+    return Intl.message(
+      'Phổ biến',
+      name: 'popular',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Gần đây`
   String get recent {
-    return Intl.message('Gần đây', name: 'recent', desc: '', args: []);
+    return Intl.message(
+      'Gần đây',
+      name: 'recent',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đã lưu`
   String get bookmarked {
-    return Intl.message('Đã lưu', name: 'bookmarked', desc: '', args: []);
+    return Intl.message(
+      'Đã lưu',
+      name: 'bookmarked',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Không tìm thấy mẹo vặt`
@@ -2186,12 +2682,22 @@ class AppLocalizations {
 
   /// `Xóa tất cả`
   String get clearAll {
-    return Intl.message('Xóa tất cả', name: 'clearAll', desc: '', args: []);
+    return Intl.message(
+      'Xóa tất cả',
+      name: 'clearAll',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Kiến thức`
   String get knowledge {
-    return Intl.message('Kiến thức', name: 'knowledge', desc: '', args: []);
+    return Intl.message(
+      'Kiến thức',
+      name: 'knowledge',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Không tìm thấy kiến thức nào`
@@ -2206,7 +2712,12 @@ class AppLocalizations {
 
   /// `Tải lại`
   String get reload {
-    return Intl.message('Tải lại', name: 'reload', desc: '', args: []);
+    return Intl.message(
+      'Tải lại',
+      name: 'reload',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Không tìm thấy kết quả nào`
@@ -2251,7 +2762,12 @@ class AppLocalizations {
 
   /// `Xu hướng`
   String get trending {
-    return Intl.message('Xu hướng', name: 'trending', desc: '', args: []);
+    return Intl.message(
+      'Xu hướng',
+      name: 'trending',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Khám phá xu hướng`
@@ -2266,7 +2782,12 @@ class AppLocalizations {
 
   /// `Yêu thích`
   String get favorites {
-    return Intl.message('Yêu thích', name: 'favorites', desc: '', args: []);
+    return Intl.message(
+      'Yêu thích',
+      name: 'favorites',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Mục yêu thích của bạn`
@@ -2291,17 +2812,32 @@ class AppLocalizations {
 
   /// `Đánh dấu`
   String get bookmark {
-    return Intl.message('Đánh dấu', name: 'bookmark', desc: '', args: []);
+    return Intl.message(
+      'Đánh dấu',
+      name: 'bookmark',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Mục đã lưu`
   String get savedItems {
-    return Intl.message('Mục đã lưu', name: 'savedItems', desc: '', args: []);
+    return Intl.message(
+      'Mục đã lưu',
+      name: 'savedItems',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Danh mục`
   String get categories {
-    return Intl.message('Danh mục', name: 'categories', desc: '', args: []);
+    return Intl.message(
+      'Danh mục',
+      name: 'categories',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Dược liệu quý`
@@ -2316,17 +2852,32 @@ class AppLocalizations {
 
   /// `Nghiên cứu`
   String get research {
-    return Intl.message('Nghiên cứu', name: 'research', desc: '', args: []);
+    return Intl.message(
+      'Nghiên cứu',
+      name: 'research',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Kỹ thuật`
   String get techniques {
-    return Intl.message('Kỹ thuật', name: 'techniques', desc: '', args: []);
+    return Intl.message(
+      'Kỹ thuật',
+      name: 'techniques',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Ứng dụng`
   String get applications {
-    return Intl.message('Ứng dụng', name: 'applications', desc: '', args: []);
+    return Intl.message(
+      'Ứng dụng',
+      name: 'applications',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Gợi ý cho bạn`
@@ -2341,27 +2892,52 @@ class AppLocalizations {
 
   /// `lượt xem`
   String get views {
-    return Intl.message('lượt xem', name: 'views', desc: '', args: []);
+    return Intl.message(
+      'lượt xem',
+      name: 'views',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `thích`
   String get likes {
-    return Intl.message('thích', name: 'likes', desc: '', args: []);
+    return Intl.message(
+      'thích',
+      name: 'likes',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `lượt thích`
   String get likesCount {
-    return Intl.message('lượt thích', name: 'likesCount', desc: '', args: []);
+    return Intl.message(
+      'lượt thích',
+      name: 'likesCount',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Đổi mới`
   String get innovation {
-    return Intl.message('Đổi mới', name: 'innovation', desc: '', args: []);
+    return Intl.message(
+      'Đổi mới',
+      name: 'innovation',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Nổi bật`
   String get featured {
-    return Intl.message('Nổi bật', name: 'featured', desc: '', args: []);
+    return Intl.message(
+      'Nổi bật',
+      name: 'featured',
+      desc: '',
+      args: [],
+    );
   }
 
   /// `Không có nội dung xu hướng`

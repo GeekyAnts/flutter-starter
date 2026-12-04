@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
 
 abstract class DiscoveryState extends Equatable {
   const DiscoveryState();

@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/ui/widget/custom_text_label.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/ui/widget/custom_text_label.dart';
 
 class CustomDropDown extends StatefulWidget {
   final double? heightOfBox;
@@ -18,22 +18,23 @@ class CustomDropDown extends StatefulWidget {
   final bool enabled;
   final String? errorRequired;
 
-  const CustomDropDown(
-      {this.heightOfBox,
-      this.margin = EdgeInsets.zero,
-      this.title = "",
-      this.hintText = "",
-      required this.listValues,
-      this.selectedIndex,
-      this.didSelected,
-      this.isRequired = false,
-      this.titleColor,
-      this.valueColor,
-      super.key,
-      this.bgColorDropdownSelect,
-      this.enabled = true,
-      this.border,
-      this.errorRequired});
+  const CustomDropDown({
+    this.heightOfBox,
+    this.margin = EdgeInsets.zero,
+    this.title = "",
+    this.hintText = "",
+    required this.listValues,
+    this.selectedIndex,
+    this.didSelected,
+    this.isRequired = false,
+    this.titleColor,
+    this.valueColor,
+    super.key,
+    this.bgColorDropdownSelect,
+    this.enabled = true,
+    this.border,
+    this.errorRequired,
+  });
 
   @override
   State<StatefulWidget> createState() {
@@ -48,7 +49,8 @@ class CustomDropDownState extends State<CustomDropDown> {
   @override
   void initState() {
     super.initState();
-    if (widget.selectedIndex != null && widget.selectedIndex! < (widget.listValues?.length ?? 0)) {
+    if (widget.selectedIndex != null &&
+        widget.selectedIndex! < (widget.listValues?.length ?? 0)) {
       selectedIndex = widget.selectedIndex;
     }
   }
@@ -81,16 +83,19 @@ class CustomDropDownState extends State<CustomDropDown> {
         children: [
           if (widget.title.isNotEmpty)
             CustomTextLabel.renderBaseTitle(
-                title: widget.title,
-                isRequired: widget.isRequired,
-                titleColor: widget.titleColor ?? AppColors.colorTitle),
+              title: widget.title,
+              isRequired: widget.isRequired,
+              titleColor: widget.titleColor ?? AppColors.colorTitle,
+            ),
           Container(
             height: widget.heightOfBox ?? 45,
             padding: EdgeInsets.symmetric(horizontal: 10),
             decoration: BoxDecoration(
               color: AppColors.white,
               borderRadius: BorderRadius.circular(5),
-              border: widget.border ?? Border.all(width: 1, color: AppColors.border),
+              border:
+                  widget.border ??
+                  Border.all(width: 1, color: AppColors.border),
             ),
             child: DropdownButtonHideUnderline(
               child: Theme(
@@ -109,7 +114,11 @@ class CustomDropDownState extends State<CustomDropDown> {
                           });
                         }
                       : null,
-                  style: TextStyle(color: AppColors.white, fontSize: 14, fontWeight: FontWeight.w400),
+                  style: TextStyle(
+                    color: AppColors.white,
+                    fontSize: 14,
+                    fontWeight: FontWeight.w400,
+                  ),
                   hint: CustomTextLabel(
                     widget.hintText,
                     color: AppColors.hintTextColor,
@@ -119,11 +128,12 @@ class CustomDropDownState extends State<CustomDropDown> {
                     width: 15,
                     // height: 10,
                     margin: EdgeInsets.only(right: 4),
-                    child: Icon(Icons.arrow_drop_down_sharp
-                        // width: 10,
-                        // height: 10,
-                        // fit: BoxFit.contain,
-                        ),
+                    child: Icon(
+                      Icons.arrow_drop_down_sharp,
+                      // width: 10,
+                      // height: 10,
+                      // fit: BoxFit.contain,
+                    ),
                   ),
                   isExpanded: true,
                 ),
@@ -131,10 +141,8 @@ class CustomDropDownState extends State<CustomDropDown> {
             ),
           ),
           errorText.isNotEmpty
-              ? ErrorTextWidget(
-                  errorText: errorText,
-                )
-              : Container()
+              ? ErrorTextWidget(errorText: errorText)
+              : Container(),
         ],
       ),
     );

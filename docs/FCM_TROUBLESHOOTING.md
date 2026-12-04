@@ -132,7 +132,7 @@ void main() async {
 ### Trước khi test:
 1. ✅ Clean build:
    ```bash
-   cd /Users/username/develops/base_app/sotaynamduoc
+   cd /Users/username/develops/base_app/codebase_app
    flutter clean
    flutter pub get
    cd ios && pod install && cd ..

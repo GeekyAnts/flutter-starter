@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:loading_animation_widget/loading_animation_widget.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/res/dimens.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/res/dimens.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
 
 enum LoadingType {
   waveDots,

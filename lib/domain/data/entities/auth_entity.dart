@@ -1,4 +1,4 @@
-import 'package:sotaynamduoc/domain/data/models/user_model.dart';
+import 'package:codebase_app/domain/data/models/user_model.dart';
 
 import 'base_entity.dart';
 
@@ -7,12 +7,11 @@ class AuthEntity extends BaseEntity {
   String refreshToken = '';
   UserModel? user;
 
-
   @override
   AuthEntity.fromJson(Map<String, dynamic> json) : super.fromJson(json) {
     accessToken = json['accessToken'];
     refreshToken = json['refreshToken'];
-    user = UserModel.fromJson (json['user'] as Map<String, dynamic>);
+    user = UserModel.fromJson(json['user'] as Map<String, dynamic>);
   }
 
   @override

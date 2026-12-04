@@ -1,6 +1,5 @@
-
-import 'package:sotaynamduoc/domain/data/entities/category_entity.dart';
-import 'package:sotaynamduoc/domain/data/entities/herbal_image_entity.dart';
+import 'package:codebase_app/domain/data/entities/category_entity.dart';
+import 'package:codebase_app/domain/data/entities/herbal_image_entity.dart';
 
 class HerbalDetailEntity {
   String? id;
@@ -73,18 +72,20 @@ class HerbalDetailEntity {
     contraindications = json['contraindications']?.toString();
     sideEffects = json['sideEffects']?.toString();
     thumbnail = json['thumbnail']?.toString();
-  if (json['images'] != null) {
-  final v = json['images'];
-  final arr0 = <HerbalImageEntity>[];
-  v.forEach((v) {
-  arr0.add(HerbalImageEntity.fromJson(v));
-  });
-    images = arr0;
+    if (json['images'] != null) {
+      final v = json['images'];
+      final arr0 = <HerbalImageEntity>[];
+      v.forEach((v) {
+        arr0.add(HerbalImageEntity.fromJson(v));
+      });
+      images = arr0;
     }
     viewCount = json['viewCount']?.toInt();
     likeCount = json['likeCount']?.toInt();
     authorId = json['authorId']?.toString();
-    category = (json['category'] != null) ? CategoryEntity.fromJson(json['category']) : null;
+    category = (json['category'] != null)
+        ? CategoryEntity.fromJson(json['category'])
+        : null;
     categoryId = json['categoryId']?.toString();
     isActive = json['isActive'];
     createdAt = json['createdAt']?.toString();
@@ -111,9 +112,9 @@ class HerbalDetailEntity {
     if (images != null) {
       final v = images;
       final arr0 = [];
-  v?.forEach((v) {
-  arr0.add(v.toJson());
-  });
+      v?.forEach((v) {
+        arr0.add(v.toJson());
+      });
       data['images'] = arr0;
     }
     data['viewCount'] = viewCount;

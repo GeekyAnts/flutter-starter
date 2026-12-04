@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
 
 abstract class HerbalState extends Equatable {
   const HerbalState();
@@ -55,4 +55,4 @@ class HerbalError extends HerbalState {
 
   @override
   List<Object> get props => [message];
-} 
+}

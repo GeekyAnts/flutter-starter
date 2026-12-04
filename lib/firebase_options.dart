@@ -47,38 +47,38 @@ class DefaultFirebaseOptions {
     apiKey: 'AIzaSyBRt1APWlAgfOiVynIhzmJqO4N2aZnJ204',
     appId: '1:228679159711:web:3736612bd259ed13feb662',
     messagingSenderId: '228679159711',
-    projectId: 'sotaynamduoc',
-    authDomain: 'sotaynamduoc.firebaseapp.com',
-    storageBucket: 'sotaynamduoc.firebasestorage.app',
+    projectId: 'codebase_app',
+    authDomain: 'codebase_app.firebaseapp.com',
+    storageBucket: 'codebase_app.firebasestorage.app',
   );
 
   static const FirebaseOptions android = FirebaseOptions(
     apiKey: 'AIzaSyBRt1APWlAgfOiVynIhzmJqO4N2aZnJ204',
     appId: '1:700663881543:android:56546d0fede25cbcfeb662',
     messagingSenderId: '700663881543',
-    projectId: 'sotaynamduoc',
-    storageBucket: 'sotaynamduoc.firebasestorage.app',
+    projectId: 'codebase_app',
+    storageBucket: 'codebase_app.firebasestorage.app',
   );
 
   static const FirebaseOptions ios = FirebaseOptions(
     apiKey: 'AIzaSyCSZElPHnqewdmbkJrbzA5CnLd6WgrSOcw',
     appId: '1:700663881543:ios:57f26bd2d4cc8b82feb662',
     messagingSenderId: '700663881543',
-    projectId: 'sotaynamduoc',
-    storageBucket: 'sotaynamduoc.firebasestorage.app',
+    projectId: 'codebase_app',
+    storageBucket: 'codebase_app.firebasestorage.app',
     iosClientId:
         '228679159711-k41tgofkrglamkn6khb79ttp772ej4ir.apps.googleusercontent.com',
-    iosBundleId: 'com.example.sotaynamduoc',
+    iosBundleId: 'com.example.codebase_app',
   );
 
   static const FirebaseOptions macos = FirebaseOptions(
     apiKey: 'AIzaSyBRt1APWlAgfOiVynIhzmJqO4N2aZnJ204',
     appId: '1:228679159711:ios:3736612bd259ed13feb662',
     messagingSenderId: '228679159711',
-    projectId: 'sotaynamduoc',
-    storageBucket: 'sotaynamduoc.firebasestorage.app',
+    projectId: 'codebase_app',
+    storageBucket: 'codebase_app.firebasestorage.app',
     iosClientId:
         '228679159711-k41tgofkrglamkn6khb79ttp772ej4ir.apps.googleusercontent.com',
-    iosBundleId: 'com.example.sotaynamduoc',
+    iosBundleId: 'com.example.codebase_app',
   );
 }

@@ -1,6 +1,6 @@
-import 'package:sotaynamduoc/domain/data/datasources/datasource.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/domain/data/models/verify_pin_model.dart';
+import 'package:codebase_app/domain/data/datasources/datasource.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/models/verify_pin_model.dart';
 
 class AuthRepository {
   AuthRemoteDataSource remoteDataSource;

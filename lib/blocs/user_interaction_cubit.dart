@@ -1,8 +1,8 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base.dart';
-import 'package:sotaynamduoc/blocs/utils.dart';
-import 'package:sotaynamduoc/domain/repositories/user_interaction_repository.dart';
-import 'package:sotaynamduoc/domain/repositories/repositories.dart';
+import 'package:codebase_app/blocs/base_bloc/base.dart';
+import 'package:codebase_app/blocs/utils.dart';
+import 'package:codebase_app/domain/repositories/user_interaction_repository.dart';
+import 'package:codebase_app/domain/repositories/repositories.dart';
 
 class UserInteractionCubit extends Cubit<BaseState> {
   bool isLiked = false;

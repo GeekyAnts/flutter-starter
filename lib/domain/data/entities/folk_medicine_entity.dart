@@ -1,7 +1,7 @@
-import 'package:sotaynamduoc/domain/data/entities/category_entity.dart';
+import 'package:codebase_app/domain/data/entities/category_entity.dart';
 
 class FolkMedicineEntity {
-/*
+  /*
 {
   "id": "MQ==",
   "title": "Bài thuốc chữa rôm sảy",
@@ -94,7 +94,9 @@ class FolkMedicineEntity {
     viewCount = json['viewCount']?.toInt();
     likeCount = json['likeCount']?.toInt();
     authorId = json['authorId']?.toString();
-    category = (json['category'] != null) ? CategoryEntity.fromJson(json['category']) : null;
+    category = (json['category'] != null)
+        ? CategoryEntity.fromJson(json['category'])
+        : null;
     categoryId = json['categoryId']?.toString();
     isActive = json['isActive'];
     createdAt = json['createdAt']?.toString();

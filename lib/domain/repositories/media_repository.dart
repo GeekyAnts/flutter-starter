@@ -1,6 +1,6 @@
 import 'dart:io';
-import 'package:sotaynamduoc/domain/data/datasources/datasource.dart';
-import 'package:sotaynamduoc/domain/data/models/media_model.dart';
+import 'package:codebase_app/domain/data/datasources/datasource.dart';
+import 'package:codebase_app/domain/data/models/media_model.dart';
 
 class MediaRepository {
   final MediaRemoteDataSource remoteDataSource;

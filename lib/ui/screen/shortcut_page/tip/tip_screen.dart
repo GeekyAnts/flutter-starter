@@ -1,19 +1,19 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:scale_size/scale_size.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base_state.dart';
-import 'package:sotaynamduoc/blocs/cubit.dart';
-import 'package:sotaynamduoc/blocs/tip/tip_event.dart';
-import 'package:sotaynamduoc/blocs/tip/tip_state.dart';
-import 'package:sotaynamduoc/domain/data/enums/category_type.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/res/dimens.dart';
-import 'package:sotaynamduoc/routes.dart';
-import 'package:sotaynamduoc/ui/widget/base_appbar.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
-import 'package:sotaynamduoc/ui/screen/shortcut_page/tip/tip_detail_screen.dart';
+import 'package:codebase_app/blocs/base_bloc/base_state.dart';
+import 'package:codebase_app/blocs/cubit.dart';
+import 'package:codebase_app/blocs/tip/tip_event.dart';
+import 'package:codebase_app/blocs/tip/tip_state.dart';
+import 'package:codebase_app/domain/data/enums/category_type.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/res/dimens.dart';
+import 'package:codebase_app/routes.dart';
+import 'package:codebase_app/ui/widget/base_appbar.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
+import 'package:codebase_app/ui/screen/shortcut_page/tip/tip_detail_screen.dart';
 
 class TipScreen extends StatefulWidget {
   const TipScreen({super.key});

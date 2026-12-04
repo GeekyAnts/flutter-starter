@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:flutter_svg/svg.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base_state.dart';
-import 'package:sotaynamduoc/blocs/cubit.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/gen/assets.gen.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/ui/screen/screen.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
+import 'package:codebase_app/blocs/base_bloc/base_state.dart';
+import 'package:codebase_app/blocs/cubit.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/gen/assets.gen.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/ui/screen/screen.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
 
 class FolkMedicineMenuBodyScreen extends StatefulWidget {
   const FolkMedicineMenuBodyScreen({super.key});

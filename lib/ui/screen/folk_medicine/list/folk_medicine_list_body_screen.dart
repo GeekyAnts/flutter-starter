@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/cubit.dart';
-import 'package:sotaynamduoc/blocs/folk_medicine/folk_medicine_event.dart';
-import 'package:sotaynamduoc/blocs/folk_medicine/folk_medicine_state.dart';
-import 'package:sotaynamduoc/domain/data/models/folk_medicine_model.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/res/dimens.dart';
-import 'package:sotaynamduoc/ui/screen/screen.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
+import 'package:codebase_app/blocs/cubit.dart';
+import 'package:codebase_app/blocs/folk_medicine/folk_medicine_event.dart';
+import 'package:codebase_app/blocs/folk_medicine/folk_medicine_state.dart';
+import 'package:codebase_app/domain/data/models/folk_medicine_model.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/res/dimens.dart';
+import 'package:codebase_app/ui/screen/screen.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
 
 class FolkMedicineListBodyScreen extends StatefulWidget {
   final String categoryId;

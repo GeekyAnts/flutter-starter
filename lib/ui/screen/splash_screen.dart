@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';
-import 'package:sotaynamduoc/gen/assets.gen.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/routes.dart';
-import 'package:sotaynamduoc/ui/widget/custom_text_label.dart';
-import 'package:sotaynamduoc/utils/shared_preference.dart';
+import 'package:codebase_app/gen/assets.gen.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/routes.dart';
+import 'package:codebase_app/ui/widget/custom_text_label.dart';
+import 'package:codebase_app/utils/shared_preference.dart';
 
 class SplashScreen extends StatefulWidget {
   const SplashScreen({super.key});

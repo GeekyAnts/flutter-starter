@@ -1,4 +1,4 @@
-import 'package:sotaynamduoc/blocs/base_bloc/base_state.dart';
+import 'package:codebase_app/blocs/base_bloc/base_state.dart';
 
 class InitInteractionStatsState extends BaseState {}
 

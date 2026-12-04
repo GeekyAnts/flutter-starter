@@ -1,4 +1,4 @@
-package com.example.sotaynamduoc
+package com.example.codebase_app
 
 import io.flutter.embedding.android.FlutterActivity
 

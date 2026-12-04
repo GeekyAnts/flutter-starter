@@ -1,5 +1,5 @@
-import 'package:sotaynamduoc/domain/data/datasources/remote/user_interaction_data_source.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/datasources/remote/user_interaction_data_source.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
 
 class UserInteractionRepository {
   final UserInteractionRemoteDataSource remoteDataSource;

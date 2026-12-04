@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:scale_size/scale_size.dart';
-import 'package:sotaynamduoc/blocs/language_cubit.dart';
-import 'package:sotaynamduoc/blocs/theme_cubit.dart';
-import 'package:sotaynamduoc/constants/app_themes.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/routes.dart';
-import 'package:sotaynamduoc/utils/navigator.dart';
+import 'package:codebase_app/blocs/language_cubit.dart';
+import 'package:codebase_app/blocs/theme_cubit.dart';
+import 'package:codebase_app/constants/app_themes.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/routes.dart';
+import 'package:codebase_app/utils/navigator.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 
 RouteObserver<PageRoute> routeObserver = RouteObserver<PageRoute>();

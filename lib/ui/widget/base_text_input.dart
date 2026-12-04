@@ -2,9 +2,9 @@ import 'dart:math' as math;
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/ui/widget/custom_text_label.dart';
-import 'package:sotaynamduoc/utils/common.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/ui/widget/custom_text_label.dart';
+import 'package:codebase_app/utils/common.dart';
 import 'package:intl/intl.dart';
 
 typedef CustomTextFieldValidator<T> = String? Function(String value);

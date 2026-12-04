@@ -1,15 +1,15 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/herbal/herbal.dart';
-import 'package:sotaynamduoc/blocs/author/author.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/res/dimens.dart';
-import 'package:sotaynamduoc/ui/screen/library/detail/library_detail_screen.dart';
-import 'package:sotaynamduoc/ui/screen/library/detail/author_detail_screen.dart';
-import 'package:sotaynamduoc/ui/widget/card_row_item.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
+import 'package:codebase_app/blocs/herbal/herbal.dart';
+import 'package:codebase_app/blocs/author/author.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/res/dimens.dart';
+import 'package:codebase_app/ui/screen/library/detail/library_detail_screen.dart';
+import 'package:codebase_app/ui/screen/library/detail/author_detail_screen.dart';
+import 'package:codebase_app/ui/widget/card_row_item.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
 
 class LibraryBodyScreen extends StatefulWidget {
   const LibraryBodyScreen({super.key});

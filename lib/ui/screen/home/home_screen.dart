@@ -1,17 +1,17 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/auth/auth_cubit.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base_state.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/domain/network/api_constant.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/colors.dart';
-import 'package:sotaynamduoc/res/dimens.dart';
-import 'package:sotaynamduoc/ui/widget/base_appbar.dart';
-import 'package:sotaynamduoc/ui/screen/home/home_body.dart';
-import 'package:sotaynamduoc/ui/screen/news/news_list_screen.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
-import 'package:sotaynamduoc/routes.dart';
+import 'package:codebase_app/blocs/auth/auth_cubit.dart';
+import 'package:codebase_app/blocs/base_bloc/base_state.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/domain/network/api_constant.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/colors.dart';
+import 'package:codebase_app/res/dimens.dart';
+import 'package:codebase_app/ui/widget/base_appbar.dart';
+import 'package:codebase_app/ui/screen/home/home_body.dart';
+import 'package:codebase_app/ui/screen/news/news_list_screen.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
+import 'package:codebase_app/routes.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

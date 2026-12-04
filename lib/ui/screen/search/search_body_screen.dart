@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/ui/widget/custom_text_label.dart';
-import 'package:sotaynamduoc/blocs/search/search.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/ui/widget/custom_text_label.dart';
+import 'package:codebase_app/blocs/search/search.dart';
 
 class SearchBodyScreen extends StatelessWidget {
   const SearchBodyScreen({super.key});

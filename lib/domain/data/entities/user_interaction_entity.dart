@@ -1,11 +1,11 @@
-import 'package:sotaynamduoc/domain/data/entities/base_entity.dart';
-import 'package:sotaynamduoc/domain/data/entities/user_entity.dart';
-import 'package:sotaynamduoc/domain/data/entities/author_entity.dart';
-import 'package:sotaynamduoc/domain/data/entities/category_entity.dart';
-import 'package:sotaynamduoc/domain/data/entities/herbal_entity.dart';
-import 'package:sotaynamduoc/domain/data/entities/folk_medicine_entity.dart';
-import 'package:sotaynamduoc/domain/data/enums/interaction_type.dart';
-import 'package:sotaynamduoc/domain/data/enums/interaction_target.dart';
+import 'package:codebase_app/domain/data/entities/base_entity.dart';
+import 'package:codebase_app/domain/data/entities/user_entity.dart';
+import 'package:codebase_app/domain/data/entities/author_entity.dart';
+import 'package:codebase_app/domain/data/entities/category_entity.dart';
+import 'package:codebase_app/domain/data/entities/herbal_entity.dart';
+import 'package:codebase_app/domain/data/entities/folk_medicine_entity.dart';
+import 'package:codebase_app/domain/data/enums/interaction_type.dart';
+import 'package:codebase_app/domain/data/enums/interaction_target.dart';
 
 class UserInteractionEntity extends BaseEntity {
   String? id;

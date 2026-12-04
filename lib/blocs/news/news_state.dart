@@ -1,5 +1,5 @@
 import 'package:equatable/equatable.dart';
-import 'package:sotaynamduoc/domain/data/models/news_model.dart';
+import 'package:codebase_app/domain/data/models/news_model.dart';
 
 abstract class NewsState extends Equatable {
   const NewsState();

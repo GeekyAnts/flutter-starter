@@ -1,5 +1,5 @@
-import 'package:sotaynamduoc/domain/data/entities/folk_medicine_entity.dart';
-import 'package:sotaynamduoc/domain/data/models/category_model.dart';
+import 'package:codebase_app/domain/data/entities/folk_medicine_entity.dart';
+import 'package:codebase_app/domain/data/models/category_model.dart';
 
 class FolkMedicineModel extends FolkMedicineEntity {
   FolkMedicineModel({

@@ -1,6 +1,6 @@
-import 'package:sotaynamduoc/domain/data/datasources/datasource.dart';
-import 'package:sotaynamduoc/domain/data/models/category_model.dart';
-import 'package:sotaynamduoc/domain/data/models/tip_model.dart';
+import 'package:codebase_app/domain/data/datasources/datasource.dart';
+import 'package:codebase_app/domain/data/models/category_model.dart';
+import 'package:codebase_app/domain/data/models/tip_model.dart';
 
 class TipRepository {
   final TipDataSource _dataSource;

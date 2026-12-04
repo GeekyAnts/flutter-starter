@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/gen/i18n/generated_locales/l10n.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/ui/widget/widget.dart';
+import 'package:codebase_app/gen/i18n/generated_locales/l10n.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/ui/widget/widget.dart';
 
 class ErrorTemplate extends StatelessWidget {
   final String? message;

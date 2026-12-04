@@ -1,4 +1,4 @@
-import 'package:sotaynamduoc/domain/data/entities/author_entity.dart';
+import 'package:codebase_app/domain/data/entities/author_entity.dart';
 
 class AuthorModel extends AuthorEntity {
   AuthorModel({
@@ -51,8 +51,12 @@ class AuthorModel extends AuthorEntity {
       works: json['works']?.toString(),
       philosophy: json['philosophy']?.toString(),
       legacy: json['legacy']?.toString(),
-      birthDate: json['birthDate'] != null ? DateTime.parse(json['birthDate']) : null,
-      deathDate: json['deathDate'] != null ? DateTime.parse(json['deathDate']) : null,
+      birthDate: json['birthDate'] != null
+          ? DateTime.parse(json['birthDate'])
+          : null,
+      deathDate: json['deathDate'] != null
+          ? DateTime.parse(json['deathDate'])
+          : null,
       birthPlace: json['birthPlace']?.toString(),
       deathPlace: json['deathPlace']?.toString(),
       era: json['era']?.toString(),
@@ -63,7 +67,7 @@ class AuthorModel extends AuthorEntity {
       portrait: json['portrait']?.toString(),
       avatar: json['avatar']?.toString(),
       coverImage: json['coverImage']?.toString(),
-      galleryImages: json['galleryImages'] != null 
+      galleryImages: json['galleryImages'] != null
           ? List<String>.from(json['galleryImages'])
           : null,
       quotes: json['quotes']?.toString(),
@@ -74,8 +78,12 @@ class AuthorModel extends AuthorEntity {
       viewCount: json['viewCount']?.toInt(),
       likeCount: json['likeCount']?.toInt(),
       isActive: json['isActive'],
-      createdAt: json['createdAt'] != null ? DateTime.parse(json['createdAt']) : null,
-      updatedAt: json['updatedAt'] != null ? DateTime.parse(json['updatedAt']) : null,
+      createdAt: json['createdAt'] != null
+          ? DateTime.parse(json['createdAt'])
+          : null,
+      updatedAt: json['updatedAt'] != null
+          ? DateTime.parse(json['updatedAt'])
+          : null,
     );
   }
 
@@ -156,4 +164,4 @@ class AuthorModel extends AuthorEntity {
       updatedAt: updatedAt,
     );
   }
-} 
+}

@@ -1,7 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:dio/dio.dart';
-import 'package:sotaynamduoc/domain/network/network_impl.dart';
-import 'package:sotaynamduoc/utils/shared_preference.dart';
+import 'package:codebase_app/domain/network/network_impl.dart';
+import 'package:codebase_app/utils/shared_preference.dart';
 
 void main() {
   group('Network Token Refresh Tests', () {

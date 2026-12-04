@@ -1,10 +1,10 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:shared_preferences/shared_preferences.dart';
-import 'package:sotaynamduoc/domain/repositories/news_repository.dart';
-import 'package:sotaynamduoc/domain/repositories/herbal_repository.dart';
-import 'package:sotaynamduoc/domain/repositories/folk_medicine_repository.dart';
-import 'package:sotaynamduoc/blocs/search/search_event.dart';
-import 'package:sotaynamduoc/blocs/search/search_state.dart';
+import 'package:codebase_app/domain/repositories/news_repository.dart';
+import 'package:codebase_app/domain/repositories/herbal_repository.dart';
+import 'package:codebase_app/domain/repositories/folk_medicine_repository.dart';
+import 'package:codebase_app/blocs/search/search_event.dart';
+import 'package:codebase_app/blocs/search/search_state.dart';
 
 class SearchBloc extends Bloc<SearchEvent, SearchState> {
   final NewsRepository newsRepository;

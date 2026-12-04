@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:scale_size/scale_size.dart';
-import 'package:sotaynamduoc/domain/data/models/data_source_model.dart';
-import 'package:sotaynamduoc/res/resources.dart';
-import 'package:sotaynamduoc/ui/widget/custom_text_label.dart';
+import 'package:codebase_app/domain/data/models/data_source_model.dart';
+import 'package:codebase_app/res/resources.dart';
+import 'package:codebase_app/ui/widget/custom_text_label.dart';
 
 class SourceReferenceWidget extends StatelessWidget {
   final DataSourceModel? dataSource;

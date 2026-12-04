@@ -1,7 +1,7 @@
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/domain/repositories/news_repository.dart';
-import 'package:sotaynamduoc/blocs/knowledge/knowledge_event.dart';
-import 'package:sotaynamduoc/blocs/knowledge/knowledge_state.dart';
+import 'package:codebase_app/domain/repositories/news_repository.dart';
+import 'package:codebase_app/blocs/knowledge/knowledge_event.dart';
+import 'package:codebase_app/blocs/knowledge/knowledge_state.dart';
 
 class KnowledgeBloc extends Bloc<KnowledgeEvent, KnowledgeState> {
   final NewsRepository newsRepository;

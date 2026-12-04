@@ -1,7 +1,5 @@
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/domain/data/datasources/datasource.dart';
-
-
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/domain/data/datasources/datasource.dart';
 
 class AuthorRepository {
   final AuthorRemoteDataSource dataSource;
@@ -10,7 +8,7 @@ class AuthorRepository {
 
   Future<List<AuthorModel>> getAuthors({int page = 1, int size = 10}) async {
     try {
-      return await dataSource.getAuthors( page: page, size: size);
+      return await dataSource.getAuthors(page: page, size: size);
     } catch (e) {
       return Future.error(e);
     }
@@ -87,4 +85,4 @@ class AuthorRepository {
       return Future.error(e);
     }
   }
-} 
+}

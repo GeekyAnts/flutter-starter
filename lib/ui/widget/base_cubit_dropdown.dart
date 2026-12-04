@@ -1,12 +1,13 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
-import 'package:sotaynamduoc/blocs/base_bloc/base.dart';
-import 'package:sotaynamduoc/domain/data/models/models.dart';
-import 'package:sotaynamduoc/ui/widget/base_dropdown.dart';
+import 'package:codebase_app/blocs/base_bloc/base.dart';
+import 'package:codebase_app/domain/data/models/models.dart';
+import 'package:codebase_app/ui/widget/base_dropdown.dart';
 
 typedef ValueChanged<T> = void Function(int index, T value);
 
-class BaseCubitDropDown<T extends BaseDropdownModel, C extends Cubit<BaseState>> extends StatelessWidget {
+class BaseCubitDropDown<T extends BaseDropdownModel, C extends Cubit<BaseState>>
+    extends StatelessWidget {
   final C cubit;
   final EdgeInsets margin;
   final String title;
@@ -17,7 +18,8 @@ class BaseCubitDropDown<T extends BaseDropdownModel, C extends Cubit<BaseState>>
   final Key? baseCubitDropDownKey;
   final String? errorRequired;
 
-  const BaseCubitDropDown({super.key, 
+  const BaseCubitDropDown({
+    super.key,
     this.baseCubitDropDownKey,
     required this.cubit,
     this.margin = EdgeInsets.zero,
@@ -32,8 +34,9 @@ class BaseCubitDropDown<T extends BaseDropdownModel, C extends Cubit<BaseState>>
   @override
   Widget build(BuildContext context) {
     return BlocProvider<C>(
-        create: (_) => cubit,
-        child: BlocBuilder<C, BaseState>(builder: (_, state) {
+      create: (_) => cubit,
+      child: BlocBuilder<C, BaseState>(
+        builder: (_, state) {
           List<T>? listData;
           String hintText = this.hintText;
           if (state is LoadedState<List<T>>) {
@@ -48,24 +51,26 @@ class BaseCubitDropDown<T extends BaseDropdownModel, C extends Cubit<BaseState>>
           int? selectedIndex;
           try {
             selectedIndex = listData?.indexOf(initData!);
-          } catch (e) {
-          }
+          } catch (e) {}
           return CustomDropDown(
-              key: baseCubitDropDownKey,
-              errorRequired: errorRequired,
-              selectedIndex: selectedIndex,
-              isRequired: isRequired,
-              didSelected: (int index) {
-                try {
-                  didSelected?.call(index, listData![index]);
-                } catch (e) {
-                  print("===build =====$e");
-                }
-              },
-              hintText: hintText,
-              title: title,
-              margin: margin,
-              listValues: listData?.map((e) => e.name?.toString() ?? "").toList());
-        }));
+            key: baseCubitDropDownKey,
+            errorRequired: errorRequired,
+            selectedIndex: selectedIndex,
+            isRequired: isRequired,
+            didSelected: (int index) {
+              try {
+                didSelected?.call(index, listData![index]);
+              } catch (e) {
+                print("===build =====$e");
+              }
+            },
+            hintText: hintText,
+            title: title,
+            margin: margin,
+            listValues: listData?.map((e) => e.name?.toString() ?? "").toList(),
+          );
+        },
+      ),
+    );
   }
 }

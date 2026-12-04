@@ -1,6 +1,6 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import 'package:sotaynamduoc/ui/widget/base_progress_indicator.dart';
+import 'package:codebase_app/ui/widget/base_progress_indicator.dart';
 
 class BaseNetworkImage extends StatelessWidget {
   final String? url;

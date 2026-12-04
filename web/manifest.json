@@ -1,6 +1,6 @@
 {
-    "name": "sotaynamduoc",
-    "short_name": "sotaynamduoc",
+    "name": "codebase_app",
+    "short_name": "codebase_app",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
